@@ -4,4 +4,20 @@ Status: `todo` | `doing` | `done` | `dropped`
 
 | # | Task | Status | Done when |
 |---|------|--------|-----------|
-| 1 | Write the PRD | todo | `docs/PRD.md` has no TODOs left |
+| 1 | Write the PRD and docs | done | `docs/PRD.md`, `ARCHITECTURE.md`, `DECISIONS.md` have no TODOs left |
+| 2 | Fill in CLAUDE.md and README (stack, commands, rules) | todo | No TODOs left in either file |
+| 3 | Scaffold Vite + React + TS with pnpm, ESLint, Prettier | todo | `pnpm dev`, `pnpm build`, `pnpm lint` all run clean |
+| 4 | Set Vite `base` to `/NovaXRLacrosse/` | todo | `pnpm preview` serves the page and assets under the base path |
+| 5 | Design tokens and global styles (redesign) | todo | `tokens.css` defines colors, type, spacing; light/dark both work |
+| 6 | Layout: Navbar (with active section), Section, Footer | todo | Nav links scroll to sections and highlight the current one |
+| 7 | Content types and data files in `src/content/` | todo | All types from ARCHITECTURE.md exist; `tsc` passes |
+| 8 | Port old site content (sections, metrics, team, testimonials) | todo | Every section from `LacrosseWebsite_OLD` renders with its text |
+| 9 | Move media (3 videos, 3 images) into `public/` | todo | All media load in `pnpm preview` with alt text and labels |
+| 10 | Build the Timeline section | todo | Timeline renders entries in order and works on phones |
+| 11 | Build the Learnings section | todo | Learnings render from data, grouped if categories are used |
+| 12 | Hero animation (shot trajectory) | todo | Plays once on load; skipped with reduced motion |
+| 13 | Write real Timeline and Learnings content | todo | No `draft` entries left in either |
+| 14 | Replace placeholder metrics and testimonials | todo | No `XX` values or bracketed notes left |
+| 15 | CI workflow (lint, type check, build, Lighthouse, links) | todo | Runs on a PR and passes |
+| 16 | Deploy workflow to GitHub Pages | todo | Merging to `main` publishes the site |
+| 17 | Cutover: retire the Astro site | todo | Live URL serves the React site; old code archived or removed |
