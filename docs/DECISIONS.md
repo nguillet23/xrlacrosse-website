@@ -3,3 +3,11 @@
 One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 
 - 2026-11-13: Use the standard project layout (project-scaffold skill), because it keeps plans, docs, and progress in predictable places
+- 2026-11-13: Rebuild the site in React instead of continuing the Astro version, because the team found Astro hard to understand and maintain
+- 2026-11-13: Use Vite + React + TypeScript (not Next.js or Astro with React parts), because it's the simplest React setup and the site is a single static page
+- 2026-11-13: Keep the same repo (`xrlacrosse-nova/NovaXRLacrosse`) and GitHub Pages URL, because this replaces the old site rather than adding a second one
+- 2026-11-13: Port the old site's content and structure mostly as is, and add Timeline and Learnings sections, because the content already works and the new sections tell the story of the project
+- 2026-11-13: Keep content in typed TS data files under `src/content/`, because text updates shouldn't require touching layout code
+- 2026-11-13: Self-host compressed `.mp4` videos in `public/videos/` (no Git LFS), carried over from the Astro plan, because Pages serves them directly and LFS files don't deploy to Pages
+- 2026-11-13: Plain CSS with tokens and CSS Modules, no Tailwind, because it keeps the styling readable without another tool to learn
+- 2026-11-13: Carry over two rules from the old site: Claude never commits or pushes (it suggests a commit message instead), and nothing is merged or deployed without the user's approval, because the user wants control over what goes live
