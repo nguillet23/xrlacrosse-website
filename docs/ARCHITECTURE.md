@@ -5,21 +5,21 @@
 - **Vite + React + TypeScript (strict):** a plain single-page app with no framework layer on top, so there's less to learn than Astro or Next.js.
 - **Styling:** plain CSS with design tokens (CSS variables) in one global file, plus CSS Modules per component.
 - **Package manager:** pnpm, Node 22 LTS.
-- **Quality:** ESLint, Prettier, `tsc` type check, Lighthouse CI, link check.
+- **Quality:** oxlint, Prettier, `tsc` type check, Lighthouse CI, link check.
 - **Hosting:** GitHub Pages through a GitHub Actions workflow. The repo is `xrlacrosse-nova/xrlacrosse-nova.github.io`, so the site is served at the root (https://xrlacrosse-nova.github.io/) and Vite `base` stays at its default, `/`.
 
 ## Visual design
 
 Villanova colors, based on the Villanova Athletics site (https://villanova.com/index.aspx). Values come from its stylesheet:
 
-| Token | Hex | Use |
-|-------|-----|-----|
-| `--nova-navy` | `#00205B` | Primary brand color: nav, headings, buttons |
-| `--nova-navy-deep` | `#020930` | Dark section backgrounds, footer |
-| `--nova-blue` | `#3DB7E4` | Accent: links, highlights, active nav, the ball in the hero animation |
-| `--nova-gray-light` | `#F0F0F0` | Light section backgrounds, cards |
-| `--nova-gray` | `#636363` | Secondary text |
-| white | `#FFFFFF` | Main background, text on navy |
+| Token               | Hex       | Use                                                                   |
+| ------------------- | --------- | --------------------------------------------------------------------- |
+| `--nova-navy`       | `#00205B` | Primary brand color: nav, headings, buttons                           |
+| `--nova-navy-deep`  | `#020930` | Dark section backgrounds, footer                                      |
+| `--nova-blue`       | `#3DB7E4` | Accent: links, highlights, active nav, the ball in the hero animation |
+| `--nova-gray-light` | `#F0F0F0` | Light section backgrounds, cards                                      |
+| `--nova-gray`       | `#636363` | Secondary text                                                        |
+| white               | `#FFFFFF` | Main background, text on navy                                         |
 
 Fonts: villanova.com uses DIN OT, Gotham, and Klinic Slab, which are paid fonts. We use free look-alikes from Google Fonts or Fontsource: **Barlow / Barlow Condensed** (like DIN) for headings and **Montserrat** (like Gotham) for body text. A slab font is optional.
 

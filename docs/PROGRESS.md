@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (scaffold)
+
+- Scaffolded Vite 8 + React 19 + TypeScript 7 (strict) with oxlint and Prettier; placeholder page, Villanova favicon, folders for `components/`, `content/`, `styles/`. Task 3 done.
+- `pnpm typecheck`, `lint`, `format:check`, and `build` all pass; `pnpm preview` serves the page and media.
+- Next: design tokens and global styles (task 5), or create the GitHub repo (task 4a) when ready.
+
 ## 2026-11-13 (CLAUDE.md and README)
 
 - Filled in CLAUDE.md (stack, planned commands, conventions, git rules) and README (setup, checks, content editing, contributing). Task 2 done.

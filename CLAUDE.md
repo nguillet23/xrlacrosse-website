@@ -16,12 +16,10 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 - Vite + React + TypeScript (strict)
 - Plain CSS: design tokens in `src/styles/tokens.css`, CSS Modules per component. No Tailwind.
 - pnpm, Node 22 LTS
-- ESLint, Prettier
+- oxlint (linting), Prettier (formatting)
 - GitHub Pages through GitHub Actions
 
 ## Commands
-
-The scaffold isn't built yet (`docs/TASKS.md` task 3). Once it is, these are the commands:
 
 - Install: `pnpm install`
 - Run: `pnpm dev` (http://localhost:5173/)
