@@ -2,6 +2,13 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (repo and cleanup)
+
+- New repo will be `xrlacrosse-nova/xrlacrosse-nova.github.io` (site at https://xrlacrosse-nova.github.io/). No deadline; one look (Villanova colors); timeline = major milestones; learnings written as a team.
+- Copied 3 videos and 3 images into `public/` and the Astro migration plan into `plans/Past_Plans/`, then deleted `LacrosseWebsite_OLD` locally (an empty folder may remain until Windows releases it).
+- Teammates aren't in the GitHub org yet (task 4b).
+- Next: CLAUDE.md and README (task 2), then the Vite scaffold (task 3).
+
 ## 2026-11-13 (docs)
 
 - Filled in PRD, ARCHITECTURE, DECISIONS, and TASKS: React (Vite + TS) rebuild of the Astro site, same repo and URL, same content plus new Timeline and Learnings sections.

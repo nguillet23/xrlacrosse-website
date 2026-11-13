@@ -27,7 +27,8 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - Self-hosted `.mp4` demo videos and images (existing: 3 videos, 3 images in `LacrosseWebsite_OLD/public/`).
 - Content kept in data files, separate from components, so updating text never means editing JSX layout.
 - Works on phones (no horizontal scroll) and is accessible (alt text on images, labels on videos, keyboard navigation, respects reduced motion).
-- Deploys to GitHub Pages from a new repo, `xrlacrosse-nova/LacrosseWebsite`: https://xrlacrosse-nova.github.io/LacrosseWebsite/
+- Deploys to GitHub Pages from a new repo, `xrlacrosse-nova/xrlacrosse-nova.github.io`, at the org's root URL: https://xrlacrosse-nova.github.io/
+- Timeline shows major milestones only. Learnings are written by the team as a whole, not per person.
 
 ## Out of scope
 
@@ -35,6 +36,8 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - A CMS, database, login, or backend.
 - The SeniorProjectManager task tracker (separate project).
 - Big new interactive features (a small hero animation like the old shot trajectory is fine).
+- A dark mode toggle. The site has one look in Villanova colors.
+- A launch deadline. There is no fixed date, so tasks are done in order.
 
 ## Acceptance criteria
 
