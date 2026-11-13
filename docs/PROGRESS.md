@@ -2,6 +2,14 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (section content)
+
+- Section bodies now render from `sections.ts`: text with media beside it, cards, specs, images/videos/placeholders (`MediaBlock`), links, metrics, testimonials, and team (initials avatars until photos exist). Task 8 done. Timeline and Learnings blocks render nothing yet (tasks 10, 11).
+- Fixed in browser review: portrait photos sat in full-width navy letterbox boxes (now sized to the photo); the GitHub button on the navy Results section had light-blue text on white (contrast fail).
+- All 3 photos and 3 videos load; no horizontal scroll at 1280px or 375px.
+- Photos are 3–4.5 MB each (up to 5712 px); task 9 now covers resizing them.
+- Deploy hold: nothing goes live (no public repo push, no Pages deploy) until the teammates sign off and the video audio is decided (tasks 9a, 9b).
+
 ## 2026-11-13 (old site taken down)
 
 - The old live site (https://nguillet23.github.io/SeniorLacrosseStory/) loaded with no styling: its deployed build looked for files under `/NovaXRLacrosse/`, the repo's old name. Turned off its Pages; the URL now returns 404. The repo was archived, so it was unarchived, changed, and re-archived.

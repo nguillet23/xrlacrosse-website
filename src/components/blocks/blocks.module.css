@@ -1,0 +1,200 @@
+/* Shared styles for section body blocks. Colors come from the section's local variables. */
+
+/* ---- Block wrapper and subsection title ---- */
+
+.block + .block {
+  margin-top: var(--space-16);
+}
+
+.blockTitle {
+  margin-bottom: var(--space-6);
+  font-size: var(--text-xl);
+  color: var(--heading);
+}
+
+/* ---- Text with optional media beside it ---- */
+
+.split {
+  display: grid;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 56rem) {
+  .split.hasMedia {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+  }
+}
+
+.prose {
+  max-width: var(--prose-width);
+}
+
+.prose h3 {
+  color: var(--heading);
+}
+
+/* ---- Grids ---- */
+
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---- Card (feature cards, learnings, team) ---- */
+
+.card {
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.cardTitle {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-lg);
+  color: var(--heading);
+}
+
+.cardBody {
+  margin: 0;
+}
+
+/* ---- Specs and metrics: big number, small label ---- */
+/* Markup is label (dt) first, as <dl> requires; the value is moved above it visually. */
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius);
+}
+
+.statValue {
+  order: -1;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--heading);
+}
+
+.statLabel {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.statNote {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+/* ---- Testimonials ---- */
+
+.quote {
+  margin: 0;
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.quote blockquote {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-lg);
+}
+
+.quote figcaption {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* ---- Team ---- */
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  overflow: hidden;
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--white);
+  background: var(--nova-navy);
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memberName {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--heading);
+}
+
+.memberRole {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+/* ---- Links ---- */
+
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* Two classes so it outranks the dark section's `.dark a` link color. */
+.linkRow .button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--nova-navy);
+  background: var(--white);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  transition:
+    background-color var(--duration),
+    color var(--duration);
+}
+
+.linkRow .button:hover {
+  color: var(--white);
+  background: var(--nova-navy);
+}

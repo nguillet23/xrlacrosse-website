@@ -1,6 +1,7 @@
 import { Footer } from './components/Footer.tsx';
 import { Hero } from './components/Hero.tsx';
 import { Navbar, type NavItem } from './components/Navbar.tsx';
+import { SectionBlocks } from './components/blocks/SectionBlocks.tsx';
 import { Section } from './components/Section.tsx';
 import { sections } from './content/sections.ts';
 import { hero, site } from './content/site.ts';
@@ -28,7 +29,7 @@ export default function App() {
             lead={section.lead}
             variant={section.variant}
           >
-            {/* Task 8 renders section.blocks here. */}
+            <SectionBlocks blocks={section.blocks} />
           </Section>
         ))}
       </main>

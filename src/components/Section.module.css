@@ -8,17 +8,37 @@
   }
 }
 
+/*
+ * Each background sets local colors that the blocks inside use
+ * (--surface, --surface-border, --heading, --muted), so a card or
+ * metric looks right on white, gray, or navy without its own variants.
+ */
 .light {
+  --surface: var(--bg-alt);
+  --surface-border: transparent;
+  --heading: var(--nova-navy);
+  --muted: var(--text-muted);
+
   color: var(--text);
   background: var(--bg);
 }
 
 .alt {
+  --surface: var(--white);
+  --surface-border: transparent;
+  --heading: var(--nova-navy);
+  --muted: var(--text-muted);
+
   color: var(--text);
   background: var(--bg-alt);
 }
 
 .dark {
+  --surface: rgb(255 255 255 / 0.06);
+  --surface-border: rgb(255 255 255 / 0.14);
+  --heading: var(--white);
+  --muted: var(--text-on-dark-muted);
+
   color: var(--text-on-dark);
   background: var(--bg-dark);
 }

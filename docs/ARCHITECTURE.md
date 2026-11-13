@@ -34,7 +34,8 @@ src/
   main.tsx            # entry point
   App.tsx             # page: renders sections in order
   styles/             # tokens.css, global.css
-  components/         # Navbar, Hero, Section, Footer, MediaBlock, MetricCard, Timeline, ...
+  components/         # Navbar, Hero, Section, Footer, MediaBlock
+    blocks/           # SectionBlocks: renders each section's body blocks
   hooks/              # useActiveSection (which section is on screen, for the nav)
   content/            # all site text and data (see below)
   lib/                # small helpers (asset URLs)
@@ -66,6 +67,8 @@ All content lives in typed TS files under `src/content/`; the types are in `src/
 - **Metric:** `value`, `label`, `note` · **Testimonial:** `author`, `position?`, `quote` · **TeamMember:** `name`, `position`, `photo?` · **TimelineEntry:** `date` (display text), `title`, `summary`, `media?` · **Learning:** `title`, `body`, `category`
 
 Every item has `status: 'draft' | 'final'`. Text in `[square brackets]` is placeholder copy.
+
+**Section colors:** each section background (`light`, `alt`, `dark`) sets local variables (`--surface`, `--surface-border`, `--heading`, `--muted`) that blocks use, so cards, stats, and quotes look right on any background without their own variants.
 
 ## Key boundaries
 
