@@ -1,13 +1,15 @@
 import { Footer } from './components/Footer.tsx';
 import { Hero } from './components/Hero.tsx';
-import { Navbar } from './components/Navbar.tsx';
-import { Section, type SectionVariant } from './components/Section.tsx';
-import { navItems, site } from './content/site.ts';
+import { Navbar, type NavItem } from './components/Navbar.tsx';
+import { Section } from './components/Section.tsx';
+import { sections } from './content/sections.ts';
+import { hero, site } from './content/site.ts';
 
-const HOME_ID = 'home';
-
-// Alternate white and gray backgrounds until task 7 moves variants into content.
-const variantFor = (index: number): SectionVariant => (index % 2 === 0 ? 'light' : 'alt');
+// Built once at module level so the nav's scroll listener isn't rebuilt every render.
+const navItems: NavItem[] = sections.map((section) => ({
+  id: section.id,
+  label: section.navLabel,
+}));
 
 export default function App() {
   return (
@@ -15,21 +17,22 @@ export default function App() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <Navbar brand={site.shortTitle} homeId={HOME_ID} items={navItems} />
+      <Navbar brand={site.shortTitle} homeId={hero.id} items={navItems} />
       <main id="main">
-        <Hero
-          id={HOME_ID}
-          eyebrow={site.eyebrow}
-          title={site.title}
-          lead="The new project site is under construction."
-        />
-        {navItems.map((item, index) => (
-          <Section key={item.id} id={item.id} title={item.label} variant={variantFor(index)}>
-            <p>Content for this section moves over from the old site in task 8.</p>
+        <Hero id={hero.id} eyebrow={hero.eyebrow} title={hero.title} lead={hero.lead} />
+        {sections.map((section) => (
+          <Section
+            key={section.id}
+            id={section.id}
+            title={section.title}
+            lead={section.lead}
+            variant={section.variant}
+          >
+            {/* Task 8 renders section.blocks here. */}
           </Section>
         ))}
       </main>
-      <Footer title={site.title} tagline={site.tagline} homeId={HOME_ID} />
+      <Footer title={site.title} tagline={site.tagline} homeId={hero.id} />
     </>
   );
 }

@@ -37,27 +37,35 @@ src/
   components/         # Navbar, Hero, Section, Footer, MediaBlock, MetricCard, Timeline, ...
   hooks/              # useActiveSection (which section is on screen, for the nav)
   content/            # all site text and data (see below)
+  lib/                # small helpers (asset URLs)
 public/
   videos/             # self-hosted .mp4 files
   images/
 ```
 
-## Data model (sketch)
+## Data model
 
-All content lives in typed TS files under `src/content/`, so a missing field fails the type check.
+All content lives in typed TS files under `src/content/`; the types are in `src/content/types.ts`, so a missing field fails `pnpm typecheck`. Arrays are shown in the order they're written (no `order` fields).
 
-- **Section:** `id`, `navLabel`, `title`, `lead?`, `body` (paragraphs or blocks), `media?: MediaBlock[]`, `order`, `status: 'draft' | 'final'`
-- **MediaBlock** (union on `kind`):
-  - `image`: needs `src` and `alt`
-  - `video`: needs `src` and `label`
-  - `placeholder`: needs `label`
-- **Metric:** `value`, `label`, `note`, `order`, `status`
-- **Testimonial:** `author`, `position?`, `quote`, `order`, `status`
-- **TeamMember:** `name`, `position`, `photo?`, `order`
-- **TimelineEntry:** `date`, `title`, `summary`, `media?`, `order`
-- **Learning:** `title`, `body`, `category?` (for example technical, teamwork, process)
+| File                            | Holds                                                                       |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| `site.ts`                       | Site title, tagline, hero text, project repo link                           |
+| `sections.ts`                   | The page's sections in order. The nav is built from this list.              |
+| `metrics.ts`, `testimonials.ts` | Shown in the Testing section                                                |
+| `timeline.ts`                   | Major milestones, oldest first                                              |
+| `learnings.ts`                  | Team-written lessons, grouped by category (technical, teamwork, process)    |
+| `team.ts`                       | Team members, optional photo                                                |
+| `drafts.ts`                     | Lists everything still marked `draft`; printed to the console in `pnpm dev` |
 
-`status: 'draft'` marks content that still holds placeholders, so we can list what's left before launch.
+- **SectionContent:** `id`, `navLabel`, `title`, `lead?`, `variant` (`light` / `alt` / `dark`), `status`, `blocks`
+- **Block** (union on `type`), rendered in order:
+  - `text`: heading, paragraphs, optional `media` beside them
+  - `cards`, `specs`, `media`, `links`
+  - `metrics`, `testimonials`, `timeline`, `learnings`, `team`: pull from their own data files
+- **Media** (union on `kind`): `image` needs `src` and `alt`; `video` needs `src` and `label`; `placeholder` needs `label`. `src` is a path inside `public/` with no leading slash; components turn it into a URL with `asset()` from `src/lib/asset.ts`.
+- **Metric:** `value`, `label`, `note` · **Testimonial:** `author`, `position?`, `quote` · **TeamMember:** `name`, `position`, `photo?` · **TimelineEntry:** `date` (display text), `title`, `summary`, `media?` · **Learning:** `title`, `body`, `category`
+
+Every item has `status: 'draft' | 'final'`. Text in `[square brackets]` is placeholder copy.
 
 ## Key boundaries
 

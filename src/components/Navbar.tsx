@@ -1,7 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { NavItem } from '../content/site.ts';
 import { useActiveSection } from '../hooks/useActiveSection.ts';
 import styles from './Navbar.module.css';
+
+export interface NavItem {
+  /** Section id, used as the `#anchor`. */
+  id: string;
+  label: string;
+}
 
 interface NavbarProps {
   brand: string;

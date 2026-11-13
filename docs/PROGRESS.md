@@ -2,6 +2,14 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (content model)
+
+- Added content types (`src/content/types.ts`) and data files: `site`, `sections`, `metrics`, `testimonials`, `team`, `timeline`, `learnings`, plus `drafts.ts` (lists placeholder items in the dev console) and `lib/asset.ts`. Task 7 done.
+- Ported the old site's content from `nguillet23/SeniorLacrosseStory` (`styles` branch). It's mostly placeholders: 29 draft items. Timeline (6 milestones) and Learnings (4) are outlines to fill in.
+- The old site's 5 extra photos turned out to be the same 3 photos we already had; no new images.
+- Nav, section titles, leads, and backgrounds now come from `sections.ts`; block rendering is task 8.
+- Open: confirm where the three videos belong and what each one shows.
+
 ## 2026-11-13 (old repo correction)
 
 - Correction: the old Astro site lives in `nguillet23/SeniorLacrosseStory` (live at https://nguillet23.github.io/SeniorLacrosseStory/), not `xrlacrosse-nova/NovaXRLacrosse`, which is the Unity project and has no Pages site. Fixed DECISIONS, PRD, and TASKS (cutover now targets the right repo).

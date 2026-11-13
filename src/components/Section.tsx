@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
+import type { SectionVariant } from '../content/types.ts';
 import styles from './Section.module.css';
-
-export type SectionVariant = 'light' | 'alt' | 'dark';
 
 interface SectionProps {
   /** Anchor id; must match the nav item. */

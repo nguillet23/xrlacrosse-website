@@ -22,3 +22,5 @@ One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 - 2026-11-13: Self-host fonts through Fontsource (Barlow Condensed, Montserrat) instead of linking Google Fonts, because it avoids a third-party request and works offline in `pnpm dev`
 - 2026-11-13: Never use light blue for text on white, because it fails contrast (2.3:1); it's for accents and text on navy only
 - 2026-11-13: Add `.gitattributes` forcing LF line endings, because Windows checkouts otherwise turn files to CRLF and `prettier --check` fails
+- 2026-11-13: One ordered `sections.ts` list drives the nav, section order, headings, and backgrounds, and each section's body is a list of typed blocks, because adding or reordering a section should be a one-file change
+- 2026-11-13: Old content was ported into the data files as-is (mostly bracketed placeholders, marked `draft`); the three videos were placed as best guesses (animation demo in Unity, midterm demo in Integration, player history in Testing) pending the team's confirmation
