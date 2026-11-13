@@ -2,6 +2,13 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (layout)
+
+- Added layout components: Navbar (sticky; highlights the current section; menu button below 72rem that closes on link click or Escape), Hero, Section (light/alt/dark backgrounds, light-blue rule under headings), Footer, and a skip link. Nav labels live in `src/content/site.ts`. Task 6 done.
+- `useActiveSection` picks the last section whose top has passed one-third of the way down the screen (the first version used the screen's middle and highlighted the wrong link when sections were short).
+- Tested in a browser at 1280px and 375px: every nav link highlights its section, the bottom of the page highlights Team, no horizontal scroll, skip link appears on Tab.
+- Next: content types and data files (task 7).
+
 ## 2026-11-13 (design tokens)
 
 - Added `src/styles/tokens.css` (Villanova palette, role colors, type scale, spacing, layout, motion with reduced-motion support) and rewrote `global.css` on top of it. Fonts self-hosted via Fontsource. Task 5 done.

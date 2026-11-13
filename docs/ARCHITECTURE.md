@@ -34,7 +34,8 @@ src/
   main.tsx            # entry point
   App.tsx             # page: renders sections in order
   styles/             # tokens.css, global.css
-  components/         # Navbar, Section, MediaBlock, MetricCard, Timeline, ...
+  components/         # Navbar, Hero, Section, Footer, MediaBlock, MetricCard, Timeline, ...
+  hooks/              # useActiveSection (which section is on screen, for the nav)
   content/            # all site text and data (see below)
 public/
   videos/             # self-hosted .mp4 files
