@@ -2,6 +2,11 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (old site taken down)
+
+- The old live site (https://nguillet23.github.io/SeniorLacrosseStory/) loaded with no styling: its deployed build looked for files under `/NovaXRLacrosse/`, the repo's old name. Turned off its Pages; the URL now returns 404. The repo was archived, so it was unarchived, changed, and re-archived.
+- Until the React site deploys (tasks 4a, 16), there is no live project site.
+
 ## 2026-11-13 (content model)
 
 - Added content types (`src/content/types.ts`) and data files: `site`, `sections`, `metrics`, `testimonials`, `team`, `timeline`, `learnings`, plus `drafts.ts` (lists placeholder items in the dev console) and `lib/asset.ts`. Task 7 done.

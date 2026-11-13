@@ -47,4 +47,4 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - [ ] Lighthouse scores of 90 or above for performance, accessibility, and best practices.
 - [ ] The page works at 375px width with no horizontal scroll.
 - [ ] Merging to `main` builds and deploys to GitHub Pages automatically.
-- [ ] Once the React site is live, Pages is turned off on the old site's repo (`nguillet23/SeniorLacrosseStory`, live at https://nguillet23.github.io/SeniorLacrosseStory/).
+- [x] Pages is turned off on the old site's repo (done early, 2026-11-13, because the live site was broken) (`nguillet23/SeniorLacrosseStory`, formerly https://nguillet23.github.io/SeniorLacrosseStory/).

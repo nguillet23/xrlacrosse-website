@@ -24,3 +24,4 @@ One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 - 2026-11-13: Add `.gitattributes` forcing LF line endings, because Windows checkouts otherwise turn files to CRLF and `prettier --check` fails
 - 2026-11-13: One ordered `sections.ts` list drives the nav, section order, headings, and backgrounds, and each section's body is a list of typed blocks, because adding or reordering a section should be a one-file change
 - 2026-11-13: Old content was ported into the data files as-is (mostly bracketed placeholders, marked `draft`); the three videos were placed as best guesses (animation demo in Unity, midterm demo in Integration, player history in Testing) pending the team's confirmation
+- 2026-11-13: Took the old site down before the new one is live (Pages deleted on `nguillet23/SeniorLacrosseStory`; repo unarchived, changed, and re-archived), because it was deployed with the wrong base path and showed up unstyled; a broken page is worse than none
