@@ -35,7 +35,7 @@ src/
   App.tsx             # page: renders sections in order
   styles/             # tokens.css, global.css
   components/         # Navbar, Hero, Section, Footer, MediaBlock
-    blocks/           # SectionBlocks: renders each section's body blocks
+    blocks/           # SectionBlocks (renders each section's body), Timeline, Learnings
   hooks/              # useActiveSection (which section is on screen, for the nav)
   content/            # all site text and data (see below)
   lib/                # small helpers (asset URLs)

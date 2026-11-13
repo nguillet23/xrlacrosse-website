@@ -6,6 +6,8 @@ import type { Block } from '../../content/types.ts';
 import { asset } from '../../lib/asset.ts';
 import { MediaBlock } from '../MediaBlock.tsx';
 import styles from './blocks.module.css';
+import { Learnings } from './Learnings.tsx';
+import { Timeline } from './Timeline.tsx';
 
 interface SectionBlocksProps {
   blocks: Block[];
@@ -137,10 +139,11 @@ function renderBlock(block: Block): ReactNode {
         </>
       );
 
-    // Built in tasks 10 and 11.
     case 'timeline':
+      return <Timeline />;
+
     case 'learnings':
-      return null;
+      return <Learnings />;
   }
 }
 

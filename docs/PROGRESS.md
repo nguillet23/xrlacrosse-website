@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (timeline and learnings)
+
+- Timeline: milestones on a vertical light-blue line with a dot per entry (date, title, summary, optional media). Learnings: cards grouped under Technical, Teamwork, Process. Tasks 10 and 11 done.
+- Checked at 1280px and 375px: 6 milestones and 4 learnings render, no horizontal scroll.
+- Both still hold placeholder text; real dates and lessons are task 13.
+
 ## 2026-11-13 (section content)
 
 - Section bodies now render from `sections.ts`: text with media beside it, cards, specs, images/videos/placeholders (`MediaBlock`), links, metrics, testimonials, and team (initials avatars until photos exist). Task 8 done. Timeline and Learnings blocks render nothing yet (tasks 10, 11).
