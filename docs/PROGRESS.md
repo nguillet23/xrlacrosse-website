@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (media)
+
+- Photos resized to 1200×1600 with rotation applied and metadata removed: 11 MB → 736 KB total. Task 9 done.
+- Added a poster frame for each video (`public/images/posters/`), so players show a picture before playback.
+- Videos are still 71 MB total (1080p, with audio); they'll be re-encoded once the audio decision is made (task 9a).
+
 ## 2026-11-13 (timeline and learnings)
 
 - Timeline: milestones on a vertical light-blue line with a dot per entry (date, title, summary, optional media). Learnings: cards grouped under Technical, Teamwork, Process. Tasks 10 and 11 done.

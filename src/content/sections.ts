@@ -54,6 +54,7 @@ export const sections: SectionContent[] = [
         media: {
           kind: 'video',
           src: 'videos/2_animation-midterm-demo.mp4',
+          poster: 'images/posters/2_animation-midterm-demo.jpg',
           label: 'Midterm demo of the shooter animation in Unity',
           caption: '[Caption: what this demo shows]',
         },
@@ -167,6 +168,7 @@ export const sections: SectionContent[] = [
         media: {
           kind: 'video',
           src: 'videos/1_midterm-demo.mp4',
+          poster: 'images/posters/1_midterm-demo.jpg',
           label: 'Midterm demo of the full goalie training system',
           caption: '[Caption: what this demo shows]',
         },
@@ -200,6 +202,7 @@ export const sections: SectionContent[] = [
         media: {
           kind: 'video',
           src: 'videos/3_player-history.mp4',
+          poster: 'images/posters/3_player-history.jpg',
           label: 'Recording of the player shot history feature',
           caption: '[Caption: what this demo shows]',
         },
