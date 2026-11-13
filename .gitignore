@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.local
+!.env.example
+
+# Claude Code personal settings (shared settings.json IS committed)
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
