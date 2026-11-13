@@ -22,4 +22,4 @@ Status: `todo` | `doing` | `done` | `dropped`
 | 14  | Replace placeholder metrics, testimonials, and team photos (after testing)       | todo                 | No `XX` values or bracketed notes left                                                |
 | 15  | CI workflow (lint, type check, build, Lighthouse, links)                         | todo                 | Runs on a PR and passes                                                               |
 | 16  | Deploy workflow to GitHub Pages                                                  | todo                 | Merging to `main` publishes the site                                                  |
-| 17  | Cutover: retire the Astro site                                                   | todo                 | New URL serves the React site; Pages is off on `xrlacrosse-nova/NovaXRLacrosse`       |
+| 17  | Cutover: retire the Astro site                                                   | todo                 | New URL serves the React site; Pages is off on `nguillet23/SeniorLacrosseStory`       |

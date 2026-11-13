@@ -2,6 +2,11 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (old repo correction)
+
+- Correction: the old Astro site lives in `nguillet23/SeniorLacrosseStory` (live at https://nguillet23.github.io/SeniorLacrosseStory/), not `xrlacrosse-nova/NovaXRLacrosse`, which is the Unity project and has no Pages site. Fixed DECISIONS, PRD, and TASKS (cutover now targets the right repo).
+- Checked what deleting `LacrosseWebsite_OLD` lost: nothing needed. Old content is on the remote `styles` branch; only the local `React` branch (README/gitignore/ruleset) and one CI tweak are gone.
+
 ## 2026-11-13 (layout)
 
 - Added layout components: Navbar (sticky; highlights the current section; menu button below 72rem that closes on link click or Escape), Hero, Section (light/alt/dark backgrounds, light-blue rule under headings), Footer, and a skip link. Nav labels live in `src/content/site.ts`. Task 6 done.
