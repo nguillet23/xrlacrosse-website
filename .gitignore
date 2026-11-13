@@ -29,3 +29,6 @@ build/
 # Vite
 dist-ssr/
 *.local
+
+# Lighthouse CI reports
+.lighthouseci/

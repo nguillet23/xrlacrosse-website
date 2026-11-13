@@ -1,0 +1,4 @@
+# Old Astro site: Pages turned off on 2026-11-13 (intentional 404)
+^https://nguillet23\.github\.io/SeniorLacrosseStory
+# New site: not deployed yet (tasks 4a, 16). Remove this line after the first deploy.
+^https://xrlacrosse-nova\.github\.io/?$

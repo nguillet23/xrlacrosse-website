@@ -26,6 +26,9 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 - Build: `pnpm build` (output in `dist/`), then `pnpm preview` to test the built site
 - Type check: `pnpm typecheck`
 - Lint and format: `pnpm lint`, `pnpm format:check`, `pnpm format`
+- Asset check: `pnpm check:assets` (every media path in `src/content/` exists in `public/`)
+- Lighthouse: `npx @lhci/cli@0.15.x autorun` after a build (budgets in `lighthouserc.json`)
+- CI: `.github/workflows/ci.yml` (format, lint, types, assets, build, lychee link check, Lighthouse)
 - Test: no test runner yet
 
 ## Conventions

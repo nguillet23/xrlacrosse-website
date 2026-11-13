@@ -2,6 +2,18 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (asset URLs and CI)
+
+- Task 4 done: the built site serves every asset (JS, CSS, fonts, 3 photos, 3 posters, 3 videos) with 200 at `/`; a test build under `/subtest/` prefixed the HTML, CSS, and `asset()` URLs correctly.
+- Added `.github/workflows/ci.yml`: format, lint, type check, `check:assets`, build; lychee link check on content and docs; Lighthouse on the build. Added `lighthouserc.json`, `.lycheeignore` (old site and not-yet-live new site), and `scripts/check-assets.mjs`.
+- Local Lighthouse (3 runs, mobile): performance 95–100, accessibility/best practices/SEO 100.
+- Task 15 can't finish until the repo exists (4a) and a PR runs it; after the first run, make the check names required in the `main` ruleset. Remove the new-site line from `.lycheeignore` after the first deploy.
+
+## 2026-11-13 (hero animation)
+
+- Added `Trajectory`: an SVG shot that draws itself into the top corner of a goal, then the ball pops in and the net jolts. Plays once on load (about 2 s); with reduced motion it shows the finished shot, no animation. Task 12 done.
+- Checked at 1280px and 375px, with and without reduced motion.
+
 ## 2026-11-13 (media)
 
 - Photos resized to 1200×1600 with rotation applied and metadata removed: 11 MB → 736 KB total. Task 9 done.

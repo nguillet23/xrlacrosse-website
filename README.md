@@ -31,10 +31,11 @@ There's no test runner yet. Before opening a PR, run:
 pnpm typecheck
 pnpm lint
 pnpm format:check
+pnpm check:assets
 pnpm build
 ```
 
-CI runs the same checks on every pull request.
+CI (`.github/workflows/ci.yml`) runs the same checks on every pull request, plus a link check (lychee) and Lighthouse (budgets in `lighthouserc.json`). To run Lighthouse locally after a build: `npx @lhci/cli@0.15.x autorun`.
 
 ## Editing content
 
