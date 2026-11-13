@@ -2,12 +2,46 @@
 
 ## Stack
 
-- TODO
+- **Vite + React + TypeScript (strict):** a plain single-page app with no framework layer on top, so there's less to learn than Astro or Next.js.
+- **Styling:** plain CSS with design tokens (CSS variables) in one global file, plus CSS Modules per component.
+- **Package manager:** pnpm, Node 22 LTS.
+- **Quality:** ESLint, Prettier, `tsc` type check, Lighthouse CI, link check.
+- **Hosting:** GitHub Pages through a GitHub Actions workflow. Vite `base` is set to `/NovaXRLacrosse/`.
+
+## Folder layout
+
+```
+src/
+  main.tsx            # entry point
+  App.tsx             # page: renders sections in order
+  styles/             # tokens.css, global.css
+  components/         # Navbar, Section, MediaBlock, MetricCard, Timeline, ...
+  content/            # all site text and data (see below)
+public/
+  videos/             # self-hosted .mp4 files
+  images/
+```
 
 ## Data model (sketch)
 
-TODO: main entities and how they relate
+All content lives in typed TS files under `src/content/`, so a missing field fails the type check.
+
+- **Section:** `id`, `navLabel`, `title`, `lead?`, `body` (paragraphs or blocks), `media?: MediaBlock[]`, `order`, `status: 'draft' | 'final'`
+- **MediaBlock** (union on `kind`):
+  - `image`: needs `src` and `alt`
+  - `video`: needs `src` and `label`
+  - `placeholder`: needs `label`
+- **Metric:** `value`, `label`, `note`, `order`, `status`
+- **Testimonial:** `author`, `position?`, `quote`, `order`, `status`
+- **TeamMember:** `name`, `position`, `photo?`, `order`
+- **TimelineEntry:** `date`, `title`, `summary`, `media?`, `order`
+- **Learning:** `title`, `body`, `category?` (for example technical, teamwork, process)
+
+`status: 'draft'` marks content that still holds placeholders, so we can list what's left before launch.
 
 ## Key boundaries
 
-TODO: the main parts (UI, API, DB, external services) and what each one owns
+- **Content (`src/content/`)** owns all words, numbers, and media references. Components never hardcode copy.
+- **Components (`src/components/`)** own layout and behavior only. They take typed props.
+- **Static assets (`public/`)** are served as-is. URLs are built from `import.meta.env.BASE_URL` so they work under the `/NovaXRLacrosse/` base path.
+- **CI/CD (`.github/workflows/`)** runs lint, type check, and build on PRs. It deploys to Pages on merge to `main`.
