@@ -9,7 +9,7 @@ Status: `todo` | `doing` | `done` | `dropped`
 | 3 | Scaffold Vite + React + TS with pnpm, ESLint, Prettier | todo | `pnpm dev`, `pnpm build`, `pnpm lint` all run clean |
 | 4 | Set Vite `base` to `/LacrosseWebsite/` | todo | `pnpm preview` serves the page and assets under the base path |
 | 4a | Create `xrlacrosse-nova/LacrosseWebsite` on GitHub, push, add rulesets | todo | Repo exists, `main` is protected, branch naming is enforced |
-| 5 | Design tokens and global styles (redesign) | todo | `tokens.css` defines colors, type, spacing; light/dark both work |
+| 5 | Design tokens and global styles (Villanova colors) | todo | `tokens.css` holds the Villanova palette and fonts from ARCHITECTURE.md, plus spacing |
 | 6 | Layout: Navbar (with active section), Section, Footer | todo | Nav links scroll to sections and highlight the current one |
 | 7 | Content types and data files in `src/content/` | todo | All types from ARCHITECTURE.md exist; `tsc` passes |
 | 8 | Port old site content (sections, metrics, team, testimonials) | todo | Every section from `LacrosseWebsite_OLD` renders with its text |

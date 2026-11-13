@@ -8,6 +8,21 @@
 - **Quality:** ESLint, Prettier, `tsc` type check, Lighthouse CI, link check.
 - **Hosting:** GitHub Pages through a GitHub Actions workflow. The repo is `xrlacrosse-nova/LacrosseWebsite`, and Vite `base` is set to `/LacrosseWebsite/`.
 
+## Visual design
+
+Villanova colors, based on the Villanova Athletics site (https://villanova.com/index.aspx). Values come from its stylesheet:
+
+| Token | Hex | Use |
+|-------|-----|-----|
+| `--nova-navy` | `#00205B` | Primary brand color: nav, headings, buttons |
+| `--nova-navy-deep` | `#020930` | Dark section backgrounds, footer |
+| `--nova-blue` | `#3DB7E4` | Accent: links, highlights, active nav, the ball in the hero animation |
+| `--nova-gray-light` | `#F0F0F0` | Light section backgrounds, cards |
+| `--nova-gray` | `#636363` | Secondary text |
+| white | `#FFFFFF` | Main background, text on navy |
+
+Fonts: villanova.com uses DIN OT, Gotham, and Klinic Slab, which are paid fonts. We use free look-alikes from Google Fonts or Fontsource: **Barlow / Barlow Condensed** (like DIN) for headings and **Montserrat** (like Gotham) for body text. A slab font is optional.
+
 ## Folder layout
 
 ```
