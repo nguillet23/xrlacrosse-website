@@ -5,7 +5,7 @@ Status: `todo` | `doing` | `done` | `dropped`
 | # | Task | Status | Done when |
 |---|------|--------|-----------|
 | 1 | Write the PRD and docs | done | `docs/PRD.md`, `ARCHITECTURE.md`, `DECISIONS.md` have no TODOs left |
-| 2 | Fill in CLAUDE.md and README (stack, commands, rules) | todo | No TODOs left in either file |
+| 2 | Fill in CLAUDE.md and README (stack, commands, rules) | done | No TODOs left in either file |
 | 3 | Scaffold Vite + React + TS with pnpm, ESLint, Prettier | todo | `pnpm dev`, `pnpm build`, `pnpm lint` all run clean |
 | 4 | Check asset URLs use `import.meta.env.BASE_URL` (base stays `/`) | todo | `pnpm preview` serves the page and all assets at `/` |
 | 4a | Create `xrlacrosse-nova/xrlacrosse-nova.github.io` on GitHub, push, add rulesets | todo | Repo exists, `main` is protected, branch naming is enforced |

@@ -1,13 +1,53 @@
-# LacrosseWebsite_React
+# XR Lacrosse Goalie Training: Project Website
 
-Project website for the XR Lacrosse Goalie Training senior design project (Villanova).
+Project website for the XR Lacrosse Goalie Training senior design project at Villanova University. It shows what we built (Unity, hardware, integration, testing, results), the project timeline, and what we learned.
+
+**Live site:** https://xrlacrosse-nova.github.io/
+
+## Team
+
+- Nicholas Guillet: Software Lead
+- David Sadasivam: Hardware Lead
+- William Macleod: Animation and Gameplay Lead
+
+## Built with
+
+Vite, React, TypeScript, and plain CSS, deployed to GitHub Pages with GitHub Actions.
 
 ## Getting started
 
-1. Copy `.env.example` to `.env` and fill in the values.
-2. Install: TODO
-3. Run: TODO
+You need Node 22 and pnpm.
 
-## Tests
+1. Copy `.env.example` to `.env` and fill in the values (none are needed yet).
+2. Install: `pnpm install`
+3. Run: `pnpm dev`, then open http://localhost:5173/
+4. Build: `pnpm build`, then `pnpm preview` to check the built site
 
-TODO: how to run the tests
+## Checks
+
+There's no test runner yet. Before opening a PR, run:
+
+```
+pnpm typecheck
+pnpm lint
+pnpm format:check
+pnpm build
+```
+
+CI runs the same checks on every pull request.
+
+## Editing content
+
+All site text lives in `src/content/`. To change words, numbers, timeline entries, or learnings, edit those files and leave the components alone. Put images in `public/images/` and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
+
+## Contributing
+
+`main` is protected: open a PR from a branch named `feature/…`, `fix/…`, `content/…`, `chore/…`, or `docs/…`. Each PR needs one approval and is squash-merged.
+
+## Docs
+
+- `docs/PRD.md`: what the site must do
+- `docs/ARCHITECTURE.md`: stack, folder layout, data model, colors
+- `docs/DECISIONS.md`: why things are the way they are
+- `docs/TASKS.md`: what's left
+- `docs/PROGRESS.md`: session log

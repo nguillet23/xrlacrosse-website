@@ -2,6 +2,11 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (CLAUDE.md and README)
+
+- Filled in CLAUDE.md (stack, planned commands, conventions, git rules) and README (setup, checks, content editing, contributing). Task 2 done.
+- Next: scaffold Vite + React + TS (task 3). The commands in both files assume the scripts `dev`, `build`, `preview`, `typecheck`, `lint`, `format`, and `format:check`.
+
 ## 2026-11-13 (repo and cleanup)
 
 - New repo will be `xrlacrosse-nova/xrlacrosse-nova.github.io` (site at https://xrlacrosse-nova.github.io/). No deadline; one look (Villanova colors); timeline = major milestones; learnings written as a team.

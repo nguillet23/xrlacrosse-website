@@ -17,4 +17,4 @@ One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 - 2026-11-13: Timeline shows major milestones only, and Learnings are written as a team, because the site tells the project's story rather than logging every sprint
 - 2026-11-13: Copied the 3 videos, 3 images, and the Astro migration plan out of `LacrosseWebsite_OLD`, then deleted that folder, because the media existed only in an unpushed commit and the plan was git-ignored; everything else can be recovered by cloning `xrlacrosse-nova/NovaXRLacrosse`
 - 2026-11-13: Plain CSS with tokens and CSS Modules, no Tailwind, because it keeps the styling readable without another tool to learn
-- 2026-11-13: Carry over two rules from the old site: Claude never commits or pushes (it suggests a commit message instead), and nothing is merged or deployed without the user's approval, because the user wants control over what goes live
+- 2026-11-13: Carry over two rules from the old site: Claude commits only when asked (otherwise it suggests a commit message), and nothing is pushed, merged, or deployed without the user's approval, because the user wants control over what goes live
