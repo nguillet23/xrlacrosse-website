@@ -1,0 +1,98 @@
+.svg {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  height: auto;
+  margin-inline: auto;
+  overflow: visible;
+  color: var(--text-on-dark-muted);
+}
+
+.ground {
+  stroke: currentColor;
+  stroke-width: 2;
+  opacity: 0.25;
+}
+
+.net {
+  opacity: 0.3;
+}
+
+.frame {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 6;
+  stroke-linejoin: round;
+}
+
+/* The shot draws itself from the shooter to the corner. */
+.shot {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.4s var(--ease) 0.3s forwards;
+}
+
+/* Then the ball appears in the corner... */
+.ball {
+  fill: var(--accent);
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop 0.35s var(--ease) 1.55s forwards;
+}
+
+/* ...and the net gives a little. */
+.goal {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: hit 0.5s ease-out 1.6s;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hit {
+  30% {
+    transform: translateX(4px) skewX(-1deg);
+  }
+
+  60% {
+    transform: translateX(-2px);
+  }
+}
+
+/* No motion: show the finished shot. */
+@media (prefers-reduced-motion: reduce) {
+  .shot,
+  .ball,
+  .goal {
+    animation: none;
+  }
+
+  .shot {
+    stroke-dashoffset: 0;
+  }
+
+  .ball {
+    opacity: 1;
+  }
+}

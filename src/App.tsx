@@ -3,6 +3,7 @@ import { Hero } from './components/Hero.tsx';
 import { Navbar, type NavItem } from './components/Navbar.tsx';
 import { SectionBlocks } from './components/blocks/SectionBlocks.tsx';
 import { Section } from './components/Section.tsx';
+import { Trajectory } from './components/Trajectory.tsx';
 import { sections } from './content/sections.ts';
 import { hero, site } from './content/site.ts';
 
@@ -20,7 +21,13 @@ export default function App() {
       </a>
       <Navbar brand={site.shortTitle} homeId={hero.id} items={navItems} />
       <main id="main">
-        <Hero id={hero.id} eyebrow={hero.eyebrow} title={hero.title} lead={hero.lead} />
+        <Hero
+          id={hero.id}
+          eyebrow={hero.eyebrow}
+          title={hero.title}
+          lead={hero.lead}
+          visual={<Trajectory />}
+        />
         {sections.map((section) => (
           <Section
             key={section.id}
