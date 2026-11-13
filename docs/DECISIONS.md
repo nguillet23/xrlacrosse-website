@@ -19,3 +19,6 @@ One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 - 2026-11-13: Plain CSS with tokens and CSS Modules, no Tailwind, because it keeps the styling readable without another tool to learn
 - 2026-11-13: Carry over two rules from the old site: Claude commits only when asked (otherwise it suggests a commit message), and nothing is pushed, merged, or deployed without the user's approval, because the user wants control over what goes live
 - 2026-11-13: Use oxlint (the Vite template's default) instead of ESLint, because it needs no TypeScript plugin, so TypeScript 7 works without the version pin the old site needed
+- 2026-11-13: Self-host fonts through Fontsource (Barlow Condensed, Montserrat) instead of linking Google Fonts, because it avoids a third-party request and works offline in `pnpm dev`
+- 2026-11-13: Never use light blue for text on white, because it fails contrast (2.3:1); it's for accents and text on navy only
+- 2026-11-13: Add `.gitattributes` forcing LF line endings, because Windows checkouts otherwise turn files to CRLF and `prettier --check` fails

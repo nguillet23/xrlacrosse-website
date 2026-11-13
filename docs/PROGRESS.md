@@ -2,6 +2,13 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (design tokens)
+
+- Added `src/styles/tokens.css` (Villanova palette, role colors, type scale, spacing, layout, motion with reduced-motion support) and rewrote `global.css` on top of it. Fonts self-hosted via Fontsource. Task 5 done.
+- Placeholder page now previews the look; checked at 1280px and 375px (no horizontal scroll). All text color pairs pass WCAG AA.
+- Added `.gitattributes` (LF line endings).
+- Next: layout components: Navbar with active section, Section, Footer (task 6).
+
 ## 2026-11-13 (scaffold)
 
 - Scaffolded Vite 8 + React 19 + TypeScript 7 (strict) with oxlint and Prettier; placeholder page, Villanova favicon, folders for `components/`, `content/`, `styles/`. Task 3 done.

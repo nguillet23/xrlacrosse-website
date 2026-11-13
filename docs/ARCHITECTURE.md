@@ -21,7 +21,11 @@ Villanova colors, based on the Villanova Athletics site (https://villanova.com/i
 | `--nova-gray`       | `#636363` | Secondary text                                                        |
 | white               | `#FFFFFF` | Main background, text on navy                                         |
 
-Fonts: villanova.com uses DIN OT, Gotham, and Klinic Slab, which are paid fonts. We use free look-alikes from Google Fonts or Fontsource: **Barlow / Barlow Condensed** (like DIN) for headings and **Montserrat** (like Gotham) for body text. A slab font is optional.
+Fonts: villanova.com uses DIN OT, Gotham, and Klinic Slab, which are paid fonts. We use free look-alikes, self-hosted through Fontsource (no Google Fonts requests): **Barlow Condensed** 600/700 (like DIN) for uppercase headings and **Montserrat** (variable, like Gotham) for body text.
+
+Tokens live in `src/styles/tokens.css`. Components use the role tokens (`--bg`, `--text`, `--accent`, `--link`, ...) rather than the raw palette.
+
+**Contrast rule:** light blue `#3DB7E4` is only 2.3:1 on white, so it is never used for text on light backgrounds. Use it for lines, borders, and the ball, or for text on navy (6.7:1 or better). Links on light backgrounds are navy with an underline. Every text pairing in the tokens meets WCAG AA (4.5:1).
 
 ## Folder layout
 

@@ -10,7 +10,7 @@ Status: `todo` | `doing` | `done` | `dropped`
 | 4   | Check asset URLs use `import.meta.env.BASE_URL` (base stays `/`)                 | todo                 | `pnpm preview` serves the page and all assets at `/`                                  |
 | 4a  | Create `xrlacrosse-nova/xrlacrosse-nova.github.io` on GitHub, push, add rulesets | todo                 | Repo exists, `main` is protected, branch naming is enforced                           |
 | 4b  | Add David and William to the `xrlacrosse-nova` org with write access             | todo                 | Both can approve PRs on the new repo                                                  |
-| 5   | Design tokens and global styles (Villanova colors)                               | todo                 | `tokens.css` holds the Villanova palette and fonts from ARCHITECTURE.md, plus spacing |
+| 5   | Design tokens and global styles (Villanova colors)                               | done                 | `tokens.css` holds the Villanova palette and fonts from ARCHITECTURE.md, plus spacing |
 | 6   | Layout: Navbar (with active section), Section, Footer                            | todo                 | Nav links scroll to sections and highlight the current one                            |
 | 7   | Content types and data files in `src/content/`                                   | todo                 | All types from ARCHITECTURE.md exist; `tsc` passes                                    |
 | 8   | Port old site content (sections, metrics, team, testimonials)                    | todo                 | Every section from `LacrosseWebsite_OLD` renders with its text                        |
