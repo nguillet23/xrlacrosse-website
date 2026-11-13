@@ -1,0 +1,9 @@
+# Keep LF everywhere so Prettier and git agree on Windows
+* text=auto eol=lf
+
+# Binary media
+*.mp4 binary
+*.jpeg binary
+*.jpg binary
+*.png binary
+*.woff2 binary
