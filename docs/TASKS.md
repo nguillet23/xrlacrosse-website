@@ -7,7 +7,8 @@ Status: `todo` | `doing` | `done` | `dropped`
 | 1 | Write the PRD and docs | done | `docs/PRD.md`, `ARCHITECTURE.md`, `DECISIONS.md` have no TODOs left |
 | 2 | Fill in CLAUDE.md and README (stack, commands, rules) | todo | No TODOs left in either file |
 | 3 | Scaffold Vite + React + TS with pnpm, ESLint, Prettier | todo | `pnpm dev`, `pnpm build`, `pnpm lint` all run clean |
-| 4 | Set Vite `base` to `/NovaXRLacrosse/` | todo | `pnpm preview` serves the page and assets under the base path |
+| 4 | Set Vite `base` to `/LacrosseWebsite/` | todo | `pnpm preview` serves the page and assets under the base path |
+| 4a | Create `xrlacrosse-nova/LacrosseWebsite` on GitHub, push, add rulesets | todo | Repo exists, `main` is protected, branch naming is enforced |
 | 5 | Design tokens and global styles (redesign) | todo | `tokens.css` defines colors, type, spacing; light/dark both work |
 | 6 | Layout: Navbar (with active section), Section, Footer | todo | Nav links scroll to sections and highlight the current one |
 | 7 | Content types and data files in `src/content/` | todo | All types from ARCHITECTURE.md exist; `tsc` passes |
@@ -20,4 +21,4 @@ Status: `todo` | `doing` | `done` | `dropped`
 | 14 | Replace placeholder metrics and testimonials | todo | No `XX` values or bracketed notes left |
 | 15 | CI workflow (lint, type check, build, Lighthouse, links) | todo | Runs on a PR and passes |
 | 16 | Deploy workflow to GitHub Pages | todo | Merging to `main` publishes the site |
-| 17 | Cutover: retire the Astro site | todo | Live URL serves the React site; old code archived or removed |
+| 17 | Cutover: retire the Astro site | todo | New URL serves the React site; Pages is off on `xrlacrosse-nova/NovaXRLacrosse` |

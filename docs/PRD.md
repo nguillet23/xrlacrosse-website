@@ -27,7 +27,7 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - Self-hosted `.mp4` demo videos and images (existing: 3 videos, 3 images in `LacrosseWebsite_OLD/public/`).
 - Content kept in data files, separate from components, so updating text never means editing JSX layout.
 - Works on phones (no horizontal scroll) and is accessible (alt text on images, labels on videos, keyboard navigation, respects reduced motion).
-- Deploys to GitHub Pages at the same URL as the old site: https://xrlacrosse-nova.github.io/NovaXRLacrosse/
+- Deploys to GitHub Pages from a new repo, `xrlacrosse-nova/LacrosseWebsite`: https://xrlacrosse-nova.github.io/LacrosseWebsite/
 
 ## Out of scope
 
@@ -44,4 +44,4 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - [ ] Lighthouse scores of 90 or above for performance, accessibility, and best practices.
 - [ ] The page works at 375px width with no horizontal scroll.
 - [ ] Merging to `main` builds and deploys to GitHub Pages automatically.
-- [ ] The old Astro site is retired once the React site is live at the same URL.
+- [ ] Once the React site is live, Pages is turned off on the old repo (`xrlacrosse-nova/NovaXRLacrosse`).

@@ -6,7 +6,7 @@
 - **Styling:** plain CSS with design tokens (CSS variables) in one global file, plus CSS Modules per component.
 - **Package manager:** pnpm, Node 22 LTS.
 - **Quality:** ESLint, Prettier, `tsc` type check, Lighthouse CI, link check.
-- **Hosting:** GitHub Pages through a GitHub Actions workflow. Vite `base` is set to `/NovaXRLacrosse/`.
+- **Hosting:** GitHub Pages through a GitHub Actions workflow. The repo is `xrlacrosse-nova/LacrosseWebsite`, and Vite `base` is set to `/LacrosseWebsite/`.
 
 ## Folder layout
 
@@ -43,5 +43,5 @@ All content lives in typed TS files under `src/content/`, so a missing field fai
 
 - **Content (`src/content/`)** owns all words, numbers, and media references. Components never hardcode copy.
 - **Components (`src/components/`)** own layout and behavior only. They take typed props.
-- **Static assets (`public/`)** are served as-is. URLs are built from `import.meta.env.BASE_URL` so they work under the `/NovaXRLacrosse/` base path.
+- **Static assets (`public/`)** are served as-is. URLs are built from `import.meta.env.BASE_URL` so they work under the `/LacrosseWebsite/` base path.
 - **CI/CD (`.github/workflows/`)** runs lint, type check, and build on PRs. It deploys to Pages on merge to `main`.
