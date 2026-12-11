@@ -26,6 +26,16 @@ video.media {
   max-width: 100%;
 }
 
+/* Full-width images span the column like a video. */
+img.media.fullWidth {
+  width: 100%;
+  max-height: none;
+}
+
+.figure:has(img.media.fullWidth) {
+  width: 100%;
+}
+
 .caption {
   margin-top: var(--space-2);
   font-size: var(--text-sm);

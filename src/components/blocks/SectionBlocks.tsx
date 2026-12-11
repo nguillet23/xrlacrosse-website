@@ -1,13 +1,9 @@
 import type { ReactNode } from 'react';
-import { metrics } from '../../content/metrics.ts';
 import { team } from '../../content/team.ts';
-import { testimonials } from '../../content/testimonials.ts';
 import type { Block } from '../../content/types.ts';
 import { asset } from '../../lib/asset.ts';
 import { MediaBlock } from '../MediaBlock.tsx';
 import styles from './blocks.module.css';
-import { Learnings } from './Learnings.tsx';
-import { Timeline } from './Timeline.tsx';
 
 interface SectionBlocksProps {
   blocks: Block[];
@@ -50,6 +46,17 @@ function renderBlock(block: Block): ReactNode {
     case 'media':
       return <MediaBlock media={block.media} />;
 
+    case 'gallery':
+      return (
+        <ul className={styles.grid}>
+          {block.images.map((image) => (
+            <li key={image.src}>
+              <MediaBlock media={image} />
+            </li>
+          ))}
+        </ul>
+      );
+
     case 'cards':
       return (
         <ul className={styles.grid}>
@@ -60,48 +67,6 @@ function renderBlock(block: Block): ReactNode {
             </li>
           ))}
         </ul>
-      );
-
-    case 'specs':
-      return (
-        <dl className={styles.grid}>
-          {block.specs.map((spec) => (
-            <div key={spec.label} className={styles.stat}>
-              <dt className={styles.statLabel}>{spec.label}</dt>
-              <dd className={styles.statValue}>{spec.value}</dd>
-            </div>
-          ))}
-        </dl>
-      );
-
-    case 'metrics':
-      return (
-        <dl className={styles.grid}>
-          {metrics.map((metric) => (
-            <div key={metric.label} className={styles.stat}>
-              <dt className={styles.statLabel}>{metric.label}</dt>
-              <dd className={styles.statValue}>{metric.value}</dd>
-              <dd className={styles.statNote}>{metric.note}</dd>
-            </div>
-          ))}
-        </dl>
-      );
-
-    case 'testimonials':
-      return (
-        <div className={styles.grid}>
-          {testimonials.map((item, i) => (
-            <figure key={i} className={styles.quote}>
-              <blockquote>
-                <p className={styles.cardBody}>“{item.quote}”</p>
-              </blockquote>
-              <figcaption>
-                {item.author}
-                {item.position && `, ${item.position}`}
-              </figcaption>
-            </figure>
-          ))}
-        </div>
       );
 
     case 'team':
@@ -138,12 +103,6 @@ function renderBlock(block: Block): ReactNode {
           </div>
         </>
       );
-
-    case 'timeline':
-      return <Timeline />;
-
-    case 'learnings':
-      return <Learnings />;
   }
 }
 

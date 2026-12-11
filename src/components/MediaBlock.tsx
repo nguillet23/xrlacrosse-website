@@ -21,7 +21,7 @@ export function MediaBlock({ media }: MediaBlockProps) {
     <figure className={styles.figure}>
       {media.kind === 'image' ? (
         <img
-          className={styles.media}
+          className={`${styles.media} ${media.fullWidth ? styles.fullWidth : ''}`}
           src={asset(media.src)}
           alt={media.alt}
           loading="lazy"

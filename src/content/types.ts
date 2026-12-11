@@ -7,7 +7,7 @@ export type Status = 'draft' | 'final';
 export type SectionVariant = 'light' | 'alt' | 'dark';
 
 // ---------- Media ----------
-// `src` is a path inside `public/`, without a leading slash (e.g. "images/ZipTie.jpeg").
+// `src` is a path inside `public/`, without a leading slash (e.g. "images/Team.jpeg").
 
 export interface ImageMedia {
   kind: 'image';
@@ -15,6 +15,8 @@ export interface ImageMedia {
   /** Required: describes the image for screen readers. */
   alt: string;
   caption?: string;
+  /** Fill the column width, like a video, instead of keeping the height cap. */
+  fullWidth?: boolean;
 }
 
 export interface VideoMedia {
@@ -44,12 +46,6 @@ export interface Card {
   status: Status;
 }
 
-export interface Spec {
-  label: string;
-  value: string;
-  status: Status;
-}
-
 export interface Link {
   label: string;
   href: string;
@@ -62,14 +58,11 @@ export type Block =
   /** Heading and paragraphs, with optional media beside them on wide screens. */
   | { type: 'text'; heading?: string; paragraphs: string[]; media?: Media; status: Status }
   | { type: 'cards'; title?: string; cards: Card[] }
-  | { type: 'specs'; title?: string; specs: Spec[] }
   | { type: 'media'; title?: string; media: Media }
+  /** Several images side by side, wrapping on narrow screens. */
+  | { type: 'gallery'; title?: string; images: ImageMedia[] }
   | { type: 'links'; title?: string; text?: string; links: Link[] }
-  /** These pull their entries from their own data files. */
-  | { type: 'metrics'; title?: string }
-  | { type: 'testimonials'; title?: string }
-  | { type: 'timeline' }
-  | { type: 'learnings' }
+  /** Pulls its entries from team.ts. */
   | { type: 'team' };
 
 export interface SectionContent {
@@ -86,41 +79,9 @@ export interface SectionContent {
 
 // ---------- Collections with their own data files ----------
 
-export interface Metric {
-  value: string;
-  label: string;
-  note: string;
-  status: Status;
-}
-
-export interface Testimonial {
-  author: string;
-  position?: string;
-  quote: string;
-  status: Status;
-}
-
 export interface TeamMember {
   name: string;
   position: string;
   photo?: ImageMedia;
-  status: Status;
-}
-
-export interface TimelineEntry {
-  /** Shown as written, e.g. "Sep 2025". */
-  date: string;
-  title: string;
-  summary: string;
-  media?: Media;
-  status: Status;
-}
-
-export type LearningCategory = 'technical' | 'teamwork' | 'process';
-
-export interface Learning {
-  title: string;
-  body: string;
-  category: LearningCategory;
   status: Status;
 }

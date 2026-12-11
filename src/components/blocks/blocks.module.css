@@ -46,7 +46,7 @@
   list-style: none;
 }
 
-/* ---- Card (feature cards, learnings, team) ---- */
+/* ---- Card (feature cards, team) ---- */
 
 .card {
   padding: var(--space-6);
@@ -64,66 +64,6 @@
 
 .cardBody {
   margin: 0;
-}
-
-/* ---- Specs and metrics: big number, small label ---- */
-/* Markup is label (dt) first, as <dl> requires; the value is moved above it visually. */
-
-.stat {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  margin: 0;
-  padding: var(--space-6);
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius);
-}
-
-.statValue {
-  order: -1;
-  margin: 0;
-  font-family: var(--font-heading);
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  line-height: 1;
-  color: var(--heading);
-}
-
-.statLabel {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.statNote {
-  margin: 0;
-  font-size: var(--text-sm);
-  color: var(--muted);
-}
-
-/* ---- Testimonials ---- */
-
-.quote {
-  margin: 0;
-  padding: var(--space-6);
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
-  border-left: 4px solid var(--accent);
-  border-radius: var(--radius);
-}
-
-.quote blockquote {
-  margin: 0 0 var(--space-4);
-  font-size: var(--text-lg);
-}
-
-.quote figcaption {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--muted);
 }
 
 /* ---- Team ---- */

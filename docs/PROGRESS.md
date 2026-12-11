@@ -2,11 +2,19 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
-## 2026-12-11 (final demo video)
+## 2026-12-11 (photos and final content)
 
-- Cut the site to two videos: midterm demo (Integration) and final demo (Results). Removed the animation demo and player history videos and posters.
-- Added `2_final-demo.mp4` from `Final_Presentation.mp4`, encoded with the standard settings: 133 MB → 15 MB, 648×720 (the source is near-square), 88 s. Poster from the 75 s frame. Task 18 done.
-- The final demo caption is still a placeholder.
+- The page is now three sections: Team, Software, Hardware. Copy comes from the final report and presentation. Problem, System, Testing, Results, Timeline and Learnings were tried and then removed by request, along with their code (metrics, testimonials, timeline, learnings, specs).
+- Team: full-width group photo, member cards (David, Will, Nick), then the final demo video.
+- Software: Unity text with a headset capture, "How it works" cards, and a `gallery` row with the heatmap and shot trails captures from the final slides.
+- Hardware: headset text and photo, and the tool-free mount text with the final mount photo.
+- Removed unused media: the midterm video and poster, `ZipTie.jpeg` and `Environment.jpeg` (still in git history). All images are under 400 KB with metadata stripped.
+- Next: team review of the copy before anything goes public.
+
+## 2026-12-11 (GitHub repo)
+
+- Created the private repo https://github.com/nguillet23/xrlacrosse-website (no organization) and pushed; the local branch is now `main`.
+- No rulesets yet and no deploy. CI ran on the first push to `main`. The public `.github.io` repo still waits on teammate sign-off (9b).
 
 ## 2026-11-13 (video audio and re-encode)
 

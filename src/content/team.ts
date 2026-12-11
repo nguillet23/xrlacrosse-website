@@ -1,9 +1,9 @@
-// Shown by the `team` block. Add `photo` once team photos are ready (put them in public/images/team/).
+// Shown by the `team` block. A group photo sits above it in the Team section.
 
 import type { TeamMember } from './types.ts';
 
 export const team: TeamMember[] = [
-  { name: 'Nicholas Guillet', position: 'Software Lead', status: 'final' },
   { name: 'David Sadasivam', position: 'Hardware Lead', status: 'final' },
-  { name: 'William Macleod', position: 'Animation and Gameplay Lead', status: 'final' },
+  { name: 'William Macleod', position: 'Animation Lead', status: 'final' },
+  { name: 'Nicholas Guillet', position: 'Software Lead', status: 'final' },
 ];
