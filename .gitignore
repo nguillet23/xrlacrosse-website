@@ -1,6 +1,6 @@
 # Secrets
 .env
-.env.local
+*.local
 !.env.example
 
 # Claude Code personal settings (shared settings.json IS committed)
@@ -12,23 +12,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-
-# Node
+# Generated
 node_modules/
 dist/
-build/
-
-# Logs
-*.log
-
-# Vite
-dist-ssr/
-*.local
-
-# Lighthouse CI reports
 .lighthouseci/
+*.log
