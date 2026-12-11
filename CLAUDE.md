@@ -4,7 +4,7 @@ Guidance for Claude Code when working in **LacrosseWebsite_React**.
 
 ## What this is
 
-Project website for the XR Lacrosse Goalie Training senior design project (Villanova). It's a single scrolling page that shows the project (Unity, Hardware, Integration, Testing, Results), its timeline, and what the team learned. This rebuilds the old Astro site in React.
+Project website for the XR Lacrosse Goalie Training senior design project (Villanova). It's a single scrolling page that shows the project (Unity, Hardware, Integration, Testing, Results), its timeline, and what the team learned.
 
 - Repo: `xrlacrosse-nova/xrlacrosse-nova.github.io` (not created yet, see `docs/TASKS.md` 4a)
 - Live URL: https://xrlacrosse-nova.github.io/
@@ -46,7 +46,7 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 - `.env` (real secrets; never read or commit it)
 - `dist/` and `node_modules/` (generated)
 - `pnpm-lock.yaml`: let pnpm update it, never edit it by hand
-- `plans/Past_Plans/`: archived reference (including the old Astro plan), don't edit
+- `plans/Past_Plans/`: archived reference, don't edit
 
 ## Git
 

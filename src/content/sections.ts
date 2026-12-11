@@ -1,5 +1,5 @@
 // The page's sections, in display order. The nav is built from this list.
-// Text in [square brackets] is a placeholder from the old site; those items are `draft`.
+// Text in [square brackets] is a placeholder; those items are `draft`.
 
 import { site } from './site.ts';
 import type { SectionContent } from './types.ts';

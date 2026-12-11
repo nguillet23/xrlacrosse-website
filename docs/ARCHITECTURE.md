@@ -2,7 +2,7 @@
 
 ## Stack
 
-- **Vite + React + TypeScript (strict):** a plain single-page app with no framework layer on top, so there's less to learn than Astro or Next.js.
+- **Vite + React + TypeScript (strict):** a plain single-page app with no framework layer on top, so there's less to learn than a full framework like Next.js.
 - **Styling:** plain CSS with design tokens (CSS variables) in one global file, plus CSS Modules per component.
 - **Package manager:** pnpm, Node 22 LTS.
 - **Quality:** oxlint, Prettier, `tsc` type check, Lighthouse CI, link check.

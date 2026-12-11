@@ -2,7 +2,7 @@
 
 ## Problem
 
-The XR Lacrosse Goalie Training senior design project (Villanova) needs a public website that shows what we built, how we built it, and what we learned. The previous site (Astro, in `LacrosseWebsite_OLD`) works, but the team found Astro hard to understand and maintain. This rebuild keeps the same content and purpose in React, which the team is more comfortable with, and adds a project timeline and a lessons-learned section.
+The XR Lacrosse Goalie Training senior design project (Villanova) needs a public website that shows what we built, how we built it, and what we learned. It's built in React, which the team is comfortable with, and includes a project timeline and a lessons-learned section.
 
 ## Users
 
@@ -23,8 +23,8 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 
 - Single scrolling page with a sticky nav that highlights the current section.
 - Sections: Home (hero), Unity, Hardware, Integration, Testing, Results, **Timeline**, **Learnings**, Team.
-- Metrics block (accuracy, latency, test subjects, user rating) and testimonials, as on the old site.
-- Self-hosted `.mp4` demo videos and images (existing: 3 videos, 3 images in `LacrosseWebsite_OLD/public/`).
+- Metrics block (accuracy, latency, test subjects, user rating) and testimonials.
+- Self-hosted `.mp4` demo videos and images (existing: 3 videos, 3 images in `public/`).
 - Content kept in data files, separate from components, so updating text never means editing JSX layout.
 - Works on phones (no horizontal scroll) and is accessible (alt text on images, labels on videos, keyboard navigation, respects reduced motion).
 - Deploys to GitHub Pages from a new repo, `xrlacrosse-nova/xrlacrosse-nova.github.io`, at the org's root URL: https://xrlacrosse-nova.github.io/
@@ -35,16 +35,15 @@ The XR Lacrosse Goalie Training senior design project (Villanova) needs a public
 - Multiple pages or routing (one page is enough).
 - A CMS, database, login, or backend.
 - The SeniorProjectManager task tracker (separate project).
-- Big new interactive features (a small hero animation like the old shot trajectory is fine).
+- Big new interactive features (a small hero animation like the shot trajectory is fine).
 - A dark mode toggle. The site has one look in Villanova colors.
 - A launch deadline. There is no fixed date, so tasks are done in order.
 
 ## Acceptance criteria
 
-- [ ] Every section from the old site exists, plus Timeline and Learnings.
+- [ ] Every section listed in Must-haves exists.
 - [ ] No placeholder content is left (no `XX%`, no `[What you measured]`).
 - [ ] Every image has alt text and every video has a label.
 - [ ] Lighthouse scores of 90 or above for performance, accessibility, and best practices.
 - [ ] The page works at 375px width with no horizontal scroll.
 - [ ] Merging to `main` builds and deploys to GitHub Pages automatically.
-- [x] Pages is turned off on the old site's repo (done early, 2026-11-13, because the live site was broken) (`nguillet23/SeniorLacrosseStory`, formerly https://nguillet23.github.io/SeniorLacrosseStory/).
