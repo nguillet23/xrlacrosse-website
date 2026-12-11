@@ -31,6 +31,7 @@ export function MediaBlock({ media }: MediaBlockProps) {
         <video
           className={styles.media}
           controls
+          muted
           playsInline
           preload="metadata"
           poster={media.poster ? asset(media.poster) : undefined}
