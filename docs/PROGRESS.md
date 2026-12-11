@@ -2,6 +2,14 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-11-13 (video audio and re-encode)
+
+- Audio decision: mute. Videos now start muted (`muted` on the player); the sound is kept so viewers can unmute. Task 9a done.
+- Re-encoded all three to 720p (CRF 24, faststart, metadata stripped): 71 MB → 29 MB. A 1:1 frame crop showed only slight softening, invisible at on-page size. Durations unchanged.
+- Checked in a browser: all 3 videos load at 1280×720, report `muted`, no errors.
+- Video placements confirmed. Added task 18 for the final ending-demo video.
+- The deploy hold now waits only on teammate sign-off (9b).
+
 ## 2026-11-13 (asset URLs and CI)
 
 - Task 4 done: the built site serves every asset (JS, CSS, fonts, 3 photos, 3 posters, 3 videos) with 200 at `/`; a test build under `/subtest/` prefixed the HTML, CSS, and `asset()` URLs correctly.
