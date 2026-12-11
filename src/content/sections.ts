@@ -48,17 +48,6 @@ export const sections: SectionContent[] = [
           },
         ],
       },
-      {
-        type: 'media',
-        title: 'Early development demo',
-        media: {
-          kind: 'video',
-          src: 'videos/2_animation-midterm-demo.mp4',
-          poster: 'images/posters/2_animation-midterm-demo.jpg',
-          label: 'Midterm demo of the shooter animation in Unity',
-          caption: '[Caption: what this demo shows]',
-        },
-      },
     ],
   },
   {
@@ -196,17 +185,6 @@ export const sections: SectionContent[] = [
         },
         status: 'draft',
       },
-      {
-        type: 'media',
-        title: 'Player shot history',
-        media: {
-          kind: 'video',
-          src: 'videos/3_player-history.mp4',
-          poster: 'images/posters/3_player-history.jpg',
-          label: 'Recording of the player shot history feature',
-          caption: '[Caption: what this demo shows]',
-        },
-      },
       { type: 'metrics', title: 'Key metrics' },
       { type: 'testimonials', title: 'User feedback' },
     ],
@@ -221,10 +199,13 @@ export const sections: SectionContent[] = [
     blocks: [
       {
         type: 'media',
+        title: 'Final demo',
         media: {
-          kind: 'placeholder',
-          label: 'Final product showcase',
-          hint: 'Professional product photography',
+          kind: 'video',
+          src: 'videos/2_final-demo.mp4',
+          poster: 'images/posters/2_final-demo.jpg',
+          label: 'Final presentation demo of the goalie training system, seen through the headset',
+          caption: '[Caption: what this demo shows]',
         },
       },
       {

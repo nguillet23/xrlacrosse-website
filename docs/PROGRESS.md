@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-11 (final demo video)
+
+- Cut the site to two videos: midterm demo (Integration) and final demo (Results). Removed the animation demo and player history videos and posters.
+- Added `2_final-demo.mp4` from `Final_Presentation.mp4`, encoded with the standard settings: 133 MB → 15 MB, 648×720 (the source is near-square), 88 s. Poster from the 75 s frame. Task 18 done.
+- The final demo caption is still a placeholder.
+
 ## 2026-11-13 (video audio and re-encode)
 
 - Audio decision: mute. Videos now start muted (`muted` on the player); the sound is kept so viewers can unmute. Task 9a done.
