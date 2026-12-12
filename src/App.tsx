@@ -26,6 +26,7 @@ export default function App() {
           title={hero.title}
           subtitle={hero.subtitle}
           lead={hero.lead}
+          action={hero.action}
           visual={<Trajectory />}
         />
         {sections.map((section) => (
@@ -40,7 +41,7 @@ export default function App() {
           </Section>
         ))}
       </main>
-      <Footer title={site.title} tagline={site.tagline} homeId={hero.id} />
+      <Footer title={site.title} tagline={site.tagline} homeId={hero.id} repo={site.repo} />
     </>
   );
 }

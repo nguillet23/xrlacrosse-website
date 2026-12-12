@@ -28,13 +28,22 @@
   color: var(--text-on-dark-muted);
 }
 
-.top {
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
   font-size: var(--text-sm);
   font-weight: 600;
   color: var(--link-on-dark);
   text-decoration: none;
 }
 
-.top:hover {
+.link:hover {
   text-decoration: underline;
 }

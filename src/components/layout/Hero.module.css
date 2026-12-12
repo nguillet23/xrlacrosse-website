@@ -47,6 +47,29 @@
   color: var(--text-on-dark-muted);
 }
 
+/* White button on the dark hero: the one call to action on the page. */
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  margin-top: var(--space-8);
+  padding: var(--space-3) var(--space-6);
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  transition:
+    background-color var(--duration),
+    transform var(--duration) var(--ease);
+}
+
+.action:hover {
+  background: var(--bg-quiet);
+  transform: translateY(-2px);
+}
+
 .visual {
   min-width: 0;
 }
@@ -54,7 +77,8 @@
 /* Entrance: headline, subtitle and lead rise in one after another, while the shot draws. */
 .title,
 .subtitle,
-.lead {
+.lead,
+.action {
   animation: rise var(--duration-slow) var(--ease) both;
 }
 
@@ -64,6 +88,10 @@
 
 .lead {
   animation-delay: 240ms;
+}
+
+.action {
+  animation-delay: 360ms;
 }
 
 @keyframes rise {
@@ -76,7 +104,12 @@
 @media (prefers-reduced-motion: reduce) {
   .title,
   .subtitle,
-  .lead {
+  .lead,
+  .action {
     animation: none;
+  }
+
+  .action:hover {
+    transform: none;
   }
 }
