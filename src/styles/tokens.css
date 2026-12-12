@@ -34,8 +34,12 @@
   --border: #d9d9db;
 
   /* ---- Type ---- */
-  --font-heading: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  --font-body: 'Montserrat Variable', system-ui, sans-serif;
+  /* One variable family; headings use its condensed width. */
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --width-condensed: 72%; /* font-stretch for headings (Archivo supports 62–125%) */
+  --width-normal: 100%;
 
   --text-sm: 0.875rem;
   --text-base: 1rem;

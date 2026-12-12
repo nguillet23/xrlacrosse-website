@@ -1,8 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource/barlow-condensed/600.css';
-import '@fontsource/barlow-condensed/700.css';
-import '@fontsource-variable/montserrat';
+// Width and weight axes: headings use the condensed width, body text the normal one.
+import '@fontsource-variable/archivo/wdth.css';
 import './styles/tokens.css';
 import './styles/global.css';
 import App from './App.tsx';

@@ -36,7 +36,7 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 - **Content goes in `src/content/`, not components.** All text, numbers, and media references live in typed TS data files there. Components take typed props and never hardcode copy.
 - **Media needs text alternatives.** Images need `alt` and videos need `label`. The `MediaBlock` type enforces this.
 - **Asset URLs** are built from `import.meta.env.BASE_URL`, never hardcoded like `/videos/x.mp4`.
-- **Colors and fonts** come only from the tokens in `tokens.css` (Villanova palette, Barlow and Montserrat). Don't add raw hex values in components. The site has one look, with no dark mode.
+- **Colors and fonts** come only from the tokens in `tokens.css` (Villanova palette, Archivo). Don't add raw hex values in components. The site has one look, with no dark mode.
 - **Naming:** components in `PascalCase.tsx` with a matching `PascalCase.module.css`. Content files in `camelCase.ts`.
 - **Videos** are compressed `.mp4` files in `public/videos/`, under 50 MB each. No Git LFS.
 - Respect `prefers-reduced-motion` for any animation.
