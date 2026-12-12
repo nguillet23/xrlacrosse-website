@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (plans folder, README)
+
+- Moved `plans/` to `docs/plans/` and gitignored it (local only now); updated the session-start hook, CLAUDE.md and `.prettierignore`.
+- README rewritten as a short description of the project: what's on the site, the team and advisor, and links to the live site and the project code.
+- Removed the empty `tests/` folder (no test runner).
+
 ## 2026-12-12 (animations)
 
 - Added small animations (user request): section headers and blocks fade up the first time they scroll into view (`Reveal` + `useInView`), the hero headline, subtitle and lead rise in one after another, images zoom 2% on hover (not videos), and the active nav link gets an underline that grows in (wide screens). Smooth scrolling was already on. Everything is off under reduced motion; reveals also show when printing.
