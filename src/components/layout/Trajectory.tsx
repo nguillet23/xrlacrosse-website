@@ -8,7 +8,7 @@ export function Trajectory() {
   return (
     <svg
       className={styles.svg}
-      viewBox="0 0 640 420"
+      viewBox="0 0 640 560"
       role="img"
       aria-label="A shot arcing into the top corner of a lacrosse goal"
     >
@@ -19,22 +19,22 @@ export function Trajectory() {
       </defs>
 
       {/* Ground line */}
-      <path className={styles.ground} d="M0 380H640" />
+      <path className={styles.ground} d="M0 520H640" />
 
       <g className={styles.goal}>
         <rect
           className={styles.net}
-          x="400"
+          x="270"
           y="130"
-          width="200"
-          height="250"
+          width="350"
+          height="390"
           fill="url(#hero-net)"
         />
-        <path className={styles.frame} d="M400 380V130H600V380" />
+        <path className={styles.frame} d="M270 520V130H620V520" />
       </g>
 
-      <path className={styles.shot} pathLength={1} d="M24 372C170 352 300 120 556 182" />
-      <circle className={styles.ball} cx="556" cy="182" r="11" />
+      <path className={styles.shot} pathLength={1} d="M24 512C180 492 280 70 572 180" />
+      <circle className={styles.ball} cx="572" cy="180" r="13" />
     </svg>
   );
 }
