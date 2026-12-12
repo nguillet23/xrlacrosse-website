@@ -11,7 +11,9 @@ export const site = {
 
 export const hero = {
   id: 'home',
-  eyebrow: 'Villanova University senior design',
-  title: 'Extended Reality Lacrosse Goalie Training',
+  /** The big headline. */
+  title: site.shortTitle,
+  /** The full project name, shown under the headline. */
+  subtitle: site.title,
   lead: 'Goalie reaction training on the Magic Leap 2. A virtual shooter and goal appear in any room, so a goalie can take realistic shots alone, with their own stick, without being hit.',
 } as const;

@@ -3,12 +3,17 @@
 /* ---- Block wrapper and subsection title ---- */
 
 .block + .block {
-  margin-top: var(--space-16);
+  margin-top: var(--space-24);
+}
+
+/* The team row sits close to the photo above it. */
+.block:has(.team) {
+  margin-top: var(--space-8);
 }
 
 .blockTitle {
-  margin-bottom: var(--space-6);
-  font-size: var(--text-xl);
+  margin-bottom: var(--space-4);
+  font-size: var(--text-2xl);
   color: var(--heading);
 }
 
@@ -17,13 +22,18 @@
 .split {
   display: grid;
   gap: var(--space-8);
-  align-items: start;
+  align-items: center;
 }
 
 @media (min-width: 56rem) {
   .split.hasMedia {
     grid-template-columns: 1fr 1fr;
-    gap: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  /* Media on the left; the text stays first in reading order. */
+  .split.mediaFirst > figure {
+    order: -1;
   }
 }
 
@@ -31,69 +41,47 @@
   max-width: var(--prose-width);
 }
 
-.prose h3 {
+.heading {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-2xl);
   color: var(--heading);
 }
 
-/* ---- Grids ---- */
+/* ---- Gallery: images side by side ---- */
 
-.grid {
+.gallery {
   display: grid;
-  gap: var(--space-4);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-8);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-/* ---- Card (feature cards, team) ---- */
+/* ---- Team: a plain row of names and roles ---- */
 
-.card {
-  padding: var(--space-6);
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
-  border-top: 3px solid var(--accent);
-  border-radius: var(--radius);
-}
-
-/* ---- Team ---- */
-
-.member {
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-}
-
-.avatar {
-  flex: none;
+.team {
   display: grid;
-  place-items: center;
-  width: 4rem;
-  height: 4rem;
-  overflow: hidden;
-  font-family: var(--font-heading);
-  font-size: var(--text-xl);
-  font-weight: 700;
-  color: var(--white);
-  background: var(--nova-navy);
-  border: 3px solid var(--accent);
-  border-radius: 50%;
-}
-
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  gap: var(--space-6) var(--space-8);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .memberName {
   margin: 0;
-  font-size: var(--text-lg);
+  font-size: var(--text-2xl);
   color: var(--heading);
 }
 
 .memberRole {
   margin: 0;
-  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.teamNote {
+  margin: var(--space-6) 0 0;
+  font-size: var(--text-lg);
   color: var(--muted);
 }

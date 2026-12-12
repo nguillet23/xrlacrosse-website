@@ -23,8 +23,8 @@ export default function App() {
       <main id="main">
         <Hero
           id={hero.id}
-          eyebrow={hero.eyebrow}
           title={hero.title}
+          subtitle={hero.subtitle}
           lead={hero.lead}
           visual={<Trajectory />}
         />

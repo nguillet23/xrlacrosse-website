@@ -3,8 +3,8 @@
 /** `draft` = still holds placeholder text. Drafts are listed in the console during `pnpm dev`. */
 export type Status = 'draft' | 'final';
 
-/** Section background: white or light gray. */
-export type SectionVariant = 'light' | 'alt';
+/** Section background: white, or navy with light text. */
+export type SectionVariant = 'light' | 'dark';
 
 // ---------- Media ----------
 // `src` is a path inside `public/`, without a leading slash (e.g. "images/team/team.jpg").
@@ -39,8 +39,8 @@ export type Block =
   | { type: 'media'; title?: string; media: Media }
   /** Several images side by side, wrapping on narrow screens. */
   | { type: 'gallery'; title?: string; images: ImageMedia[] }
-  /** Pulls its entries from team.ts. */
-  | { type: 'team' };
+  /** Pulls its entries from team.ts, with an optional line under the names. */
+  | { type: 'team'; note?: string };
 
 export interface SectionContent {
   /** Anchor id, used in the nav link (`#id`). */
@@ -59,6 +59,5 @@ export interface SectionContent {
 export interface TeamMember {
   name: string;
   position: string;
-  photo?: ImageMedia;
   status: Status;
 }

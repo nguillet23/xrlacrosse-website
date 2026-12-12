@@ -3,8 +3,7 @@
 }
 
 .media {
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+  border-radius: var(--radius-sm);
 }
 
 /* Images keep their own shape (most are portrait), capped in height, with no letterbox bars. */
@@ -31,9 +30,12 @@ video.media {
   width: 100%;
 }
 
+/* On navy, a filled image (like the light overview slide) sits on a light mat. */
 .fill img.media {
   width: 100%;
   max-height: none;
+  background: var(--frame, transparent);
+  padding: var(--frame-pad, 0);
 }
 
 .caption {

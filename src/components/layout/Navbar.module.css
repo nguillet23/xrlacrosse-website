@@ -22,9 +22,8 @@
   gap: var(--space-2);
   font-family: var(--font-heading);
   font-size: var(--text-xl);
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  font-stretch: var(--width-condensed);
+  font-weight: 800;
   color: var(--text-on-dark);
   text-decoration: none;
   white-space: nowrap;
@@ -109,7 +108,7 @@
   padding: var(--space-2) var(--gutter) var(--space-4);
   list-style: none;
   background: var(--bg-dark);
-  border-bottom: 3px solid var(--accent);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.08);
 }
 
 .links[data-open='true'] {
@@ -119,10 +118,8 @@
 .link {
   display: block;
   padding: var(--space-3) 0;
-  font-size: var(--text-sm);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: var(--text-base);
+  font-weight: 500;
   color: var(--text-on-dark-muted);
   text-decoration: none;
   transition: color var(--duration);
@@ -132,8 +129,9 @@
   color: var(--text-on-dark);
 }
 
+/* Active link: white, so it stands out from the muted links. */
 .link[aria-current='location'] {
-  color: var(--accent);
+  color: var(--text-on-dark);
 }
 
 /* ---- Inline links on wide screens ---- */
@@ -149,21 +147,10 @@
     gap: var(--space-6);
     padding: 0;
     background: none;
-    border: 0;
+    box-shadow: none;
   }
 
   .link {
-    position: relative;
     padding: var(--space-2) 0;
-  }
-
-  .link[aria-current='location']::after {
-    content: '';
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    height: 2px;
-    background: var(--accent);
   }
 }
