@@ -1,9 +1,9 @@
-import { Footer } from './components/Footer.tsx';
-import { Hero } from './components/Hero.tsx';
-import { Navbar, type NavItem } from './components/Navbar.tsx';
+import { Footer } from './components/layout/Footer.tsx';
+import { Hero } from './components/layout/Hero.tsx';
+import { Navbar, type NavItem } from './components/layout/Navbar.tsx';
 import { SectionBlocks } from './components/blocks/SectionBlocks.tsx';
-import { Section } from './components/Section.tsx';
-import { Trajectory } from './components/Trajectory.tsx';
+import { Section } from './components/layout/Section.tsx';
+import { Trajectory } from './components/layout/Trajectory.tsx';
 import { sections } from './content/sections.ts';
 import { hero, site } from './content/site.ts';
 
@@ -23,9 +23,10 @@ export default function App() {
       <main id="main">
         <Hero
           id={hero.id}
-          eyebrow={hero.eyebrow}
           title={hero.title}
+          subtitle={hero.subtitle}
           lead={hero.lead}
+          action={hero.action}
           visual={<Trajectory />}
         />
         {sections.map((section) => (
@@ -40,7 +41,7 @@ export default function App() {
           </Section>
         ))}
       </main>
-      <Footer title={site.title} tagline={site.tagline} homeId={hero.id} />
+      <Footer title={site.title} tagline={site.tagline} homeId={hero.id} repo={site.repo} />
     </>
   );
 }

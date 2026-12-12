@@ -1,54 +1,26 @@
 # XR Lacrosse Goalie Training: Project Website
 
-Project website for the XR Lacrosse Goalie Training senior design project at Villanova University. It shows what we built (Unity, hardware, integration, testing, results), the project timeline, and what we learned.
+This website describes our final senior design project at Villanova University: an XR training system for lacrosse goalies, built on the Magic Leap 2. A virtual shooter and goal appear in any room, so a goalie can take realistic shots alone, with their own stick, without being hit.
 
 **Live site:** https://xrlacrosse-nova.github.io/
+
+**Project code:** https://github.com/xrlacrosse-nova/NovaXRLacrosse
+
+## What's on the site
+
+- **Team:** who built it and who advised it
+- **Software:** the standalone Unity 6 app on the Magic Leap 2, how it works, and what a goalie sees after every session
+- **Hardware:** the headset and the goalie's own stick
+- **Final demo:** a video of the system in use
 
 ## Team
 
 - Nicholas Guillet: Software Lead
 - David Sadasivam: Hardware Lead
-- William Macleod: Animation and Gameplay Lead
+- William Macleod: Animation Lead
 
-## Built with
+Advised by Professor Jupina, Villanova University ECE.
 
-Vite, React, TypeScript, and plain CSS, deployed to GitHub Pages with GitHub Actions.
+## About this repo
 
-## Getting started
-
-You need Node 22 and pnpm.
-
-1. Copy `.env.example` to `.env` and fill in the values (none are needed yet).
-2. Install: `pnpm install`
-3. Run: `pnpm dev`, then open http://localhost:5173/
-4. Build: `pnpm build`, then `pnpm preview` to check the built site
-
-## Checks
-
-There's no test runner yet. Before opening a PR, run:
-
-```
-pnpm typecheck
-pnpm lint
-pnpm format:check
-pnpm check:assets
-pnpm build
-```
-
-CI (`.github/workflows/ci.yml`) runs the same checks on every pull request, plus a link check (lychee) and Lighthouse (budgets in `lighthouserc.json`). To run Lighthouse locally after a build: `npx @lhci/cli@0.15.x autorun`.
-
-## Editing content
-
-All site text lives in `src/content/`. To change words, numbers, timeline entries, or learnings, edit those files and leave the components alone. Put images in `public/images/` and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
-
-## Contributing
-
-`main` is protected: open a PR from a branch named `feature/…`, `fix/…`, `content/…`, `chore/…`, or `docs/…`. Each PR needs one approval and is squash-merged.
-
-## Docs
-
-- `docs/PRD.md`: what the site must do
-- `docs/ARCHITECTURE.md`: stack, folder layout, data model, colors
-- `docs/DECISIONS.md`: why things are the way they are
-- `docs/TASKS.md`: what's left
-- `docs/PROGRESS.md`: session log
+This repo holds only the website (Vite, React and TypeScript, hosted on GitHub Pages). The XR app itself is in the project code repo linked above.

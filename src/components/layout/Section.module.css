@@ -1,0 +1,66 @@
+.section {
+  padding-block: var(--space-section);
+}
+
+/*
+ * Each background sets local colors that the blocks inside use
+ * (--heading, --muted, --link-local, --frame, --frame-pad), so blocks look right
+ * on white or navy without their own variants.
+ */
+.light {
+  --heading: var(--nova-navy);
+  --muted: var(--text-muted);
+  --link-local: var(--link);
+  --frame: transparent;
+  --frame-pad: 0;
+
+  color: var(--text);
+  background: var(--bg);
+}
+
+.dark {
+  --heading: var(--text-on-dark);
+  --muted: var(--text-on-dark-muted);
+  --link-local: var(--link-on-dark);
+  --frame: var(--bg-quiet); /* light images (like slides) get a light mat on navy */
+  --frame-pad: var(--space-2);
+
+  color: var(--text-on-dark);
+  background: var(--bg-section-dark);
+}
+
+.dark a {
+  color: var(--link-local);
+}
+
+/* Huge title on the left, the lead on the right on wide screens. */
+.header {
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--space-12);
+}
+
+@media (min-width: 56rem) {
+  .header {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+    align-items: last baseline;
+  }
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-section);
+  font-weight: 850;
+  line-height: var(--leading-display);
+  letter-spacing: -0.02em;
+  color: var(--heading);
+}
+
+.lead {
+  max-width: 28rem;
+  margin: 0;
+  font-size: var(--text-xl);
+  line-height: 1.4;
+  color: var(--muted);
+}

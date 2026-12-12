@@ -1,0 +1,87 @@
+/* Shared styles for section body blocks. Colors come from the section's local variables. */
+
+/* ---- Block wrapper and subsection title ---- */
+
+.block + .block {
+  margin-top: var(--space-24);
+}
+
+/* The team row sits close to the photo above it. */
+.block:has(.team) {
+  margin-top: var(--space-8);
+}
+
+.blockTitle {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-2xl);
+  color: var(--heading);
+}
+
+/* ---- Text with optional media beside it ---- */
+
+.split {
+  display: grid;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 56rem) {
+  .split.hasMedia {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-16);
+  }
+
+  /* Media on the left; the text stays first in reading order. */
+  .split.mediaFirst > figure {
+    order: -1;
+  }
+}
+
+.prose {
+  max-width: var(--prose-width);
+}
+
+.heading {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-2xl);
+  color: var(--heading);
+}
+
+/* ---- Gallery: images side by side ---- */
+
+.gallery {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---- Team: a plain row of names and roles ---- */
+
+.team {
+  display: grid;
+  gap: var(--space-6) var(--space-8);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.memberName {
+  margin: 0;
+  font-size: var(--text-2xl);
+  color: var(--heading);
+}
+
+.memberRole {
+  margin: 0;
+  color: var(--muted);
+}
+
+.teamNote {
+  margin: var(--space-6) 0 0;
+  font-size: var(--text-lg);
+  color: var(--muted);
+}

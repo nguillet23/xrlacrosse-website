@@ -2,6 +2,49 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (plans folder, README)
+
+- Moved `plans/` to `docs/plans/` and gitignored it (local only now); updated the session-start hook, CLAUDE.md and `.prettierignore`.
+- README rewritten as a short description of the project: what's on the site, the team and advisor, and links to the live site and the project code.
+- Removed the empty `tests/` folder (no test runner).
+
+## 2026-12-12 (animations)
+
+- Added small animations (user request): section headers and blocks fade up the first time they scroll into view (`Reveal` + `useInView`), the hero headline, subtitle and lead rise in one after another, images zoom 2% on hover (not videos), and the active nav link gets an underline that grows in (wide screens). Smooth scrolling was already on. Everything is off under reduced motion; reveals also show when printing.
+- Checked: typecheck, lint, format, assets, build; Lighthouse 0.93 to 0.94 performance, 1.0 for the rest; all 11 reveal blocks show after scrolling in the built site.
+- Footer now links to the project repo (https://github.com/xrlacrosse-nova/NovaXRLacrosse, public) beside "Back to top"; the URL lives in `site.repo`. The hero also has a white "View the code on GitHub" button under the lead (`hero.action`), which rises in after the lead.
+- Hero graphic made taller (viewBox 640x560) with a bigger goal (350x390), so it fills more of the space beside the headline; the shot still ends in the top corner.
+- Next: user review in the browser.
+
+## 2026-12-12 (visual redesign)
+
+- Applied `plans/Current_Plans/visual-redesign.md` on `docs/remove-astro-references` (user request, not a new branch). One font (Archivo, condensed headings), sentence case, huge section titles with the lead beside them, navy Software section, no cards, avatars, shadows or blue decorative rules. The team is a plain row of names and roles. Hardware media alternates sides.
+- Hero headline is now "XR Lacrosse" with the full name under it; the eyebrow was cut. Captions cut: Final demo, overview diagram, headset photo (removed, repeated the heading), final mount. No paragraph text changed.
+- Removed the unused `photo` field from `TeamMember` (no avatars any more).
+- "Advised by Professor Jupina" moved from the Team section lead to a line under the team names (user request), through a new optional `note` on the `team` block.
+- Checked: typecheck, lint, format, assets, build; Lighthouse 0.93 performance, 1.0 for the rest; contrast on navy 8.2:1 or better for muted text.
+- Next: user review of screenshots; move the plan to `Past_Plans` once approved.
+
+## 2026-12-12 (project overview diagram)
+
+- Software "How it works" is now the project overview diagram from the final presentation (slide 6, System Description) instead of four text cards. It is saved as `images/software/project-overview.jpg`: 2560 px wide, 344 KB, with metadata stripped.
+- Removed the `cards` block type, which nothing uses anymore.
+- To check: whether the diagram's "NovaXR Lacrosse" title and "To build" footer are OK on the public site, and whether its text is readable on phones.
+
+## 2026-12-11 (photos and final content)
+
+- The page is now three sections: Team, Software, Hardware. Copy comes from the final report and presentation. Problem, System, Testing, Results, Timeline and Learnings were tried and then removed by request, along with their code (metrics, testimonials, timeline, learnings, specs).
+- Team: full-width group photo, member cards (David, Will, Nick), then the final demo video.
+- Software: Unity text with a headset capture, "How it works" cards, and a `gallery` row with the heatmap and shot trails captures from the final slides.
+- Hardware: headset text and photo, and the tool-free mount text with the final mount photo.
+- Removed unused media: the midterm video and poster, `ZipTie.jpeg` and `Environment.jpeg` (still in git history). All images are under 400 KB with metadata stripped.
+- Next: team review of the copy before anything goes public.
+
+## 2026-12-11 (GitHub repo)
+
+- Created the private repo https://github.com/nguillet23/xrlacrosse-website (no organization) and pushed; the local branch is now `main`.
+- No rulesets yet and no deploy. CI ran on the first push to `main`. The public `.github.io` repo still waits on teammate sign-off (9b).
+
 ## 2026-11-13 (video audio and re-encode)
 
 - Audio decision: mute. Videos now start muted (`muted` on the player); the sound is kept so viewers can unmute. Task 9a done.
