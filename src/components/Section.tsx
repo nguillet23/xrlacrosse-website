@@ -7,7 +7,7 @@ interface SectionProps {
   id: string;
   title: string;
   lead?: string;
-  /** Background: white, light gray, or navy. */
+  /** Background: white or light gray. */
   variant?: SectionVariant;
   children?: ReactNode;
 }

@@ -3,8 +3,8 @@
 /** `draft` = still holds placeholder text. Drafts are listed in the console during `pnpm dev`. */
 export type Status = 'draft' | 'final';
 
-/** Section background: white, light gray, or navy. */
-export type SectionVariant = 'light' | 'alt' | 'dark';
+/** Section background: white or light gray. */
+export type SectionVariant = 'light' | 'alt';
 
 // ---------- Media ----------
 // `src` is a path inside `public/`, without a leading slash (e.g. "images/Team.jpeg").
@@ -15,8 +15,6 @@ export interface ImageMedia {
   /** Required: describes the image for screen readers. */
   alt: string;
   caption?: string;
-  /** Fill the column width, like a video, instead of keeping the height cap. */
-  fullWidth?: boolean;
 }
 
 export interface VideoMedia {
@@ -29,14 +27,7 @@ export interface VideoMedia {
   caption?: string;
 }
 
-/** A labeled empty box for media we don't have yet. */
-export interface PlaceholderMedia {
-  kind: 'placeholder';
-  label: string;
-  hint?: string;
-}
-
-export type Media = ImageMedia | VideoMedia | PlaceholderMedia;
+export type Media = ImageMedia | VideoMedia;
 
 // ---------- Small pieces used inside blocks ----------
 
@@ -46,11 +37,6 @@ export interface Card {
   status: Status;
 }
 
-export interface Link {
-  label: string;
-  href: string;
-}
-
 // ---------- Section body blocks ----------
 // A section's body is a list of blocks, rendered in order.
 
@@ -58,10 +44,10 @@ export type Block =
   /** Heading and paragraphs, with optional media beside them on wide screens. */
   | { type: 'text'; heading?: string; paragraphs: string[]; media?: Media; status: Status }
   | { type: 'cards'; title?: string; cards: Card[] }
+  /** Media on its own; a standalone image fills the column width. */
   | { type: 'media'; title?: string; media: Media }
   /** Several images side by side, wrapping on narrow screens. */
   | { type: 'gallery'; title?: string; images: ImageMedia[] }
-  | { type: 'links'; title?: string; text?: string; links: Link[] }
   /** Pulls its entries from team.ts. */
   | { type: 'team' };
 

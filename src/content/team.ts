@@ -1,4 +1,4 @@
-// Shown by the `team` block. A group photo sits above it in the Team section.
+// Shown by the `team` block.
 
 import type { TeamMember } from './types.ts';
 

@@ -20,11 +20,8 @@ export function listDrafts(): string[] {
     }
   }
 
-  const collections = { team };
-  for (const [name, items] of Object.entries(collections)) {
-    const count = items.filter((item) => item.status === 'draft').length;
-    if (count > 0) drafts.push(`${name}: ${count} draft`);
-  }
+  const teamDrafts = team.filter((member) => member.status === 'draft').length;
+  if (teamDrafts > 0) drafts.push(`team: ${teamDrafts} draft`);
 
   return drafts;
 }

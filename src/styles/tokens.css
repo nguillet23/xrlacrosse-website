@@ -15,7 +15,7 @@
   /* ---- Roles: use these in components, not the palette above ---- */
   --bg: var(--white);
   --bg-alt: var(--nova-gray-light); /* light sections, cards */
-  --bg-dark: var(--nova-navy); /* dark sections, nav */
+  --bg-dark: var(--nova-navy); /* nav */
   --bg-darkest: var(--nova-navy-deep); /* footer, hero */
 
   --text: var(--nova-navy); /* body text on light backgrounds */

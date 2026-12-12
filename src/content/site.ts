@@ -7,8 +7,6 @@ export const site = {
   shortTitle: 'XR Lacrosse',
   advisor,
   tagline: `A Villanova University ECE senior design project, advised by ${advisor}.`,
-  /** Source code for the XR project itself (the Unity app). */
-  projectRepo: 'https://github.com/xrlacrosse-nova/NovaXRLacrosse',
 } as const;
 
 export const hero = {

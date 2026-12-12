@@ -4,24 +4,17 @@ import styles from './MediaBlock.module.css';
 
 interface MediaBlockProps {
   media: Media;
+  /** Fill the column width, like a video, instead of keeping the image height cap. */
+  fill?: boolean;
 }
 
-/** An image, video, or labeled placeholder, with an optional caption. */
-export function MediaBlock({ media }: MediaBlockProps) {
-  if (media.kind === 'placeholder') {
-    return (
-      <div className={styles.placeholder}>
-        <span className={styles.placeholderLabel}>{media.label}</span>
-        {media.hint && <span className={styles.placeholderHint}>{media.hint}</span>}
-      </div>
-    );
-  }
-
+/** An image or video, with an optional caption. */
+export function MediaBlock({ media, fill = false }: MediaBlockProps) {
   return (
-    <figure className={styles.figure}>
+    <figure className={fill ? `${styles.figure} ${styles.fill}` : styles.figure}>
       {media.kind === 'image' ? (
         <img
-          className={`${styles.media} ${media.fullWidth ? styles.fullWidth : ''}`}
+          className={styles.media}
           src={asset(media.src)}
           alt={media.alt}
           loading="lazy"

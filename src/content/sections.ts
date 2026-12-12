@@ -20,7 +20,6 @@ export const sections: SectionContent[] = [
           src: 'images/Team.jpeg',
           alt: 'The three team members standing together in suits and blazers in a Villanova classroom',
           caption: 'The team at the final presentation',
-          fullWidth: true,
         },
       },
       { type: 'team' },

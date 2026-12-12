@@ -26,44 +26,18 @@ video.media {
   max-width: 100%;
 }
 
-/* Full-width images span the column like a video. */
-img.media.fullWidth {
+/* A filled figure spans the column like a video. */
+.fill:has(img.media) {
+  width: 100%;
+}
+
+.fill img.media {
   width: 100%;
   max-height: none;
 }
 
-.figure:has(img.media.fullWidth) {
-  width: 100%;
-}
-
 .caption {
   margin-top: var(--space-2);
-  font-size: var(--text-sm);
-  color: var(--muted);
-}
-
-.placeholder {
-  display: grid;
-  place-content: center;
-  gap: var(--space-1);
-  min-height: 14rem;
-  padding: var(--space-6);
-  text-align: center;
-  background: var(--surface);
-  border: 2px dashed var(--muted);
-  border-radius: var(--radius);
-}
-
-.placeholderLabel {
-  font-family: var(--font-heading);
-  font-size: var(--text-lg);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--heading);
-}
-
-.placeholderHint {
   font-size: var(--text-sm);
   color: var(--muted);
 }

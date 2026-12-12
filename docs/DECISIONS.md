@@ -46,3 +46,5 @@ One line per major choice: `YYYY-MM-DD: <decision>, because <reason>`
 - 2026-12-11: Removed the zip-tie prototype photo (user request); the mount story text stays, and the final mount photo is the only mount image
 - 2026-12-11: Images can set `fullWidth: true` to fill the column like a video instead of keeping the height cap; used for the team photo so it matches the final demo video width
 - 2026-12-11: Software photos are now the final headset captures (shooter view beside the text; heatmap and shot trails in a `gallery` block) instead of the older Unity scene-view photo, which was deleted (still in git history)
+- 2026-12-12: Replaced the per-image `fullWidth` flag with placement: an image in a standalone `media` block fills the column, and images beside text or in a gallery keep the height cap. Width is a layout choice, so content no longer sets it
+- 2026-12-12: Removed the unused `links` block, `placeholder` media kind, `dark` section variant and `site.projectRepo`; nothing on the three-section page used them

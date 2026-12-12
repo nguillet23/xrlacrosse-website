@@ -14,13 +14,11 @@ export function SectionBlocks({ blocks }: SectionBlocksProps) {
   return (
     <>
       {blocks.map((block, index) => {
-        const body = renderBlock(block);
-        if (body === null) return null;
         const title = 'title' in block ? block.title : undefined;
         return (
           <div key={index} className={styles.block}>
             {title && <h3 className={styles.blockTitle}>{title}</h3>}
-            {body}
+            {renderBlock(block)}
           </div>
         );
       })}
@@ -44,7 +42,7 @@ function renderBlock(block: Block): ReactNode {
       );
 
     case 'media':
-      return <MediaBlock media={block.media} />;
+      return <MediaBlock media={block.media} fill />;
 
     case 'gallery':
       return (
@@ -88,20 +86,6 @@ function renderBlock(block: Block): ReactNode {
             </li>
           ))}
         </ul>
-      );
-
-    case 'links':
-      return (
-        <>
-          {block.text && <p>{block.text}</p>}
-          <div className={styles.linkRow}>
-            {block.links.map((link) => (
-              <a key={link.href} className={styles.button} href={link.href}>
-                {link.label} <span aria-hidden="true">→</span>
-              </a>
-            ))}
-          </div>
-        </>
       );
   }
 }
