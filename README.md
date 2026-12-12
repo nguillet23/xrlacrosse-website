@@ -1,6 +1,6 @@
 # XR Lacrosse Goalie Training: Project Website
 
-Project website for the XR Lacrosse Goalie Training senior design project at Villanova University. It shows what we built (Unity, hardware, integration, testing, results), the project timeline, and what we learned.
+Project website for the XR Lacrosse Goalie Training senior design project at Villanova University. It introduces the team and shows the software and hardware we built.
 
 **Live site:** https://xrlacrosse-nova.github.io/
 
@@ -39,7 +39,7 @@ CI (`.github/workflows/ci.yml`) runs the same checks on every pull request, plus
 
 ## Editing content
 
-All site text lives in `src/content/`. To change words, numbers, timeline entries, or learnings, edit those files and leave the components alone. Put images in `public/images/` and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
+All site text lives in `src/content/`. To change words or media, edit those files and leave the components alone. Put images in `public/images/` and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
 
 ## Contributing
 

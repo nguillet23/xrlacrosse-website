@@ -4,7 +4,7 @@ Guidance for Claude Code when working in **LacrosseWebsite_React**.
 
 ## What this is
 
-Project website for the XR Lacrosse Goalie Training senior design project (Villanova). It's a single scrolling page that shows the project (Unity, Hardware, Integration, Testing, Results), its timeline, and what the team learned.
+Project website for the XR Lacrosse Goalie Training senior design project (Villanova). It's a single scrolling page with three sections: Team, Software, Hardware.
 
 - Repo: `xrlacrosse-nova/xrlacrosse-nova.github.io` (not created yet, see `docs/TASKS.md` 4a)
 - Live URL: https://xrlacrosse-nova.github.io/
