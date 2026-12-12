@@ -6,6 +6,17 @@
   border-radius: var(--radius-sm);
 }
 
+/* Images grow a touch under the mouse. Videos stay still so their controls don't move. */
+img.media {
+  transition: transform var(--duration-slow) var(--ease);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  img.media:hover {
+    transform: scale(1.02);
+  }
+}
+
 /* Images keep their own shape (most are portrait), capped in height, with no letterbox bars. */
 img.media {
   width: auto;

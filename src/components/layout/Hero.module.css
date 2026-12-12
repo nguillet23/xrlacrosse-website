@@ -50,3 +50,33 @@
 .visual {
   min-width: 0;
 }
+
+/* Entrance: headline, subtitle and lead rise in one after another, while the shot draws. */
+.title,
+.subtitle,
+.lead {
+  animation: rise var(--duration-slow) var(--ease) both;
+}
+
+.subtitle {
+  animation-delay: 120ms;
+}
+
+.lead {
+  animation-delay: 240ms;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title,
+  .subtitle,
+  .lead {
+    animation: none;
+  }
+}

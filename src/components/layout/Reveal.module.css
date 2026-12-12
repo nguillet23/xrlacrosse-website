@@ -1,0 +1,21 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition:
+    opacity var(--duration-slow) var(--ease),
+    transform var(--duration-slow) var(--ease);
+}
+
+.reveal[data-in-view='true'] {
+  opacity: 1;
+  transform: none;
+}
+
+/* No motion: content is simply there. Print shows everything. */
+@media (prefers-reduced-motion: reduce), print {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

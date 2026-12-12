@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { SectionVariant } from '../../content/types.ts';
+import { Reveal } from './Reveal.tsx';
 import styles from './Section.module.css';
 
 interface SectionProps {
@@ -18,12 +19,14 @@ export function Section({ id, title, lead, variant = 'light', children }: Sectio
   return (
     <section id={id} aria-labelledby={headingId} className={`${styles.section} ${styles[variant]}`}>
       <div className="container">
-        <header className={styles.header}>
-          <h2 id={headingId} className={styles.title}>
-            {title}
-          </h2>
-          {lead && <p className={styles.lead}>{lead}</p>}
-        </header>
+        <Reveal>
+          <header className={styles.header}>
+            <h2 id={headingId} className={styles.title}>
+              {title}
+            </h2>
+            {lead && <p className={styles.lead}>{lead}</p>}
+          </header>
+        </Reveal>
         {children}
       </div>
     </section>

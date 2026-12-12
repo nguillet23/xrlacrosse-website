@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { team } from '../../content/team.ts';
 import type { Block } from '../../content/types.ts';
+import { Reveal } from '../layout/Reveal.tsx';
 import { MediaBlock } from './MediaBlock.tsx';
 import styles from './SectionBlocks.module.css';
 
@@ -18,10 +19,10 @@ export function SectionBlocks({ blocks }: SectionBlocksProps) {
         const mediaFirst =
           hasSideMedia(block) && blocks.slice(0, index).filter(hasSideMedia).length % 2 === 1;
         return (
-          <div key={index} className={styles.block}>
+          <Reveal key={index} className={styles.block}>
             {title && <h3 className={styles.blockTitle}>{title}</h3>}
             {renderBlock(block, mediaFirst)}
-          </div>
+          </Reveal>
         );
       })}
     </>
