@@ -2,6 +2,15 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (visual redesign)
+
+- Applied `plans/Current_Plans/visual-redesign.md` on `docs/remove-astro-references` (user request, not a new branch). One font (Archivo, condensed headings), sentence case, huge section titles with the lead beside them, navy Software section, no cards, avatars, shadows or blue decorative rules. The team is a plain row of names and roles. Hardware media alternates sides.
+- Hero headline is now "XR Lacrosse" with the full name under it; the eyebrow was cut. Captions cut: Final demo, overview diagram, headset photo (removed, repeated the heading), final mount. No paragraph text changed.
+- Removed the unused `photo` field from `TeamMember` (no avatars any more).
+- "Advised by Professor Jupina" moved from the Team section lead to a line under the team names (user request), through a new optional `note` on the `team` block.
+- Checked: typecheck, lint, format, assets, build; Lighthouse 0.93 performance, 1.0 for the rest; contrast on navy 8.2:1 or better for muted text.
+- Next: user review of screenshots; move the plan to `Past_Plans` once approved.
+
 ## 2026-12-12 (project overview diagram)
 
 - Software "How it works" is now the project overview diagram from the final presentation (slide 6, System Description) instead of four text cards. It is saved as `images/software/project-overview.jpg`: 2560 px wide, 344 KB, with metadata stripped.

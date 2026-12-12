@@ -12,16 +12,18 @@
 
 Villanova colors, based on the Villanova Athletics site (https://villanova.com/index.aspx). Values come from its stylesheet:
 
-| Token               | Hex       | Use                                                                   |
-| ------------------- | --------- | --------------------------------------------------------------------- |
-| `--nova-navy`       | `#00205B` | Primary brand color: nav, headings, buttons                           |
-| `--nova-navy-deep`  | `#020930` | Dark section backgrounds, footer                                      |
-| `--nova-blue`       | `#3DB7E4` | Accent: links, highlights, active nav, the ball in the hero animation |
-| `--nova-gray-light` | `#F0F0F0` | Light section backgrounds, cards                                      |
-| `--nova-gray`       | `#636363` | Secondary text                                                        |
-| white               | `#FFFFFF` | Main background, text on navy                                         |
+| Token               | Hex       | Use                                                                       |
+| ------------------- | --------- | ------------------------------------------------------------------------- |
+| `--nova-navy`       | `#00205B` | Nav, the dark Software section, headings on white                         |
+| `--nova-navy-deep`  | `#020930` | Hero and footer                                                           |
+| `--nova-blue`       | `#3DB7E4` | The ball: the hero shot path, the nav dot; also focus ring, links on navy |
+| `--nova-gray-light` | `#F0F0F0` | Quiet surfaces: the light mat behind the overview slide on navy           |
+| `--nova-gray`       | `#636363` | Captions and secondary text on white                                      |
+| white               | `#FFFFFF` | Team and Hardware backgrounds, text on navy                               |
 
-Fonts: villanova.com uses DIN OT, Gotham, and Klinic Slab, which are paid fonts. We use free look-alikes, self-hosted through Fontsource (no Google Fonts requests): **Barlow Condensed** 600/700 (like DIN) for uppercase headings and **Montserrat** (variable, like Gotham) for body text.
+Section rhythm: navy-deep hero, white Team, navy Software, white Hardware, navy-deep footer. Light blue means the ball, so it isn't used for decoration (no heading rules, card borders or section borders). Media sits flat with small corners, with no shadows or cards.
+
+Fonts: **Archivo** (variable, with width and weight axes), self-hosted through Fontsource (`@fontsource-variable/archivo/wdth.css`, no Google Fonts requests). One family for everything: headings use the condensed width (`--width-condensed`, 72%) at heavy weights, and body text the normal width. Everything is in sentence case.
 
 Tokens live in `src/styles/tokens.css`. Components use the role tokens (`--bg`, `--text`, `--accent`, `--link`, ...) rather than the raw palette.
 
@@ -53,20 +55,20 @@ All content lives in typed TS files under `src/content/`; the types are in `src/
 | ------------- | --------------------------------------------------------------------------- |
 | `site.ts`     | Site title, advisor, tagline, hero text                                     |
 | `sections.ts` | The page's sections in order. The nav is built from this list.              |
-| `team.ts`     | Team members, optional photo                                                |
+| `team.ts`     | Team members (name and role)                                                |
 | `drafts.ts`   | Lists everything still marked `draft`; printed to the console in `pnpm dev` |
 
-- **SectionContent:** `id`, `navLabel`, `title`, `lead?`, `variant` (`light` / `alt`), `status`, `blocks`
+- **SectionContent:** `id`, `navLabel`, `title`, `lead?`, `variant` (`light` / `dark`), `status`, `blocks`
 - **Block** (union on `type`), rendered in order:
   - `text`: heading, paragraphs, optional `media` beside them
   - `media` (a standalone image fills the column); `gallery` (images side by side)
-  - `team`: pulls from `team.ts`
+  - `team`: pulls from `team.ts`, with an optional `note` under the names (the advisor line)
 - **Media** (union on `kind`): `image` needs `src` and `alt`; `video` needs `src` and `label`. `src` is a path inside `public/` with no leading slash; components turn it into a URL with `asset()` from `src/lib/asset.ts`.
-- **TeamMember:** `name`, `position`, `photo?`
+- **TeamMember:** `name`, `position`
 
 Every item has `status: 'draft' | 'final'`. Text in `[square brackets]` is placeholder copy.
 
-**Section colors:** each section background (`light`, `alt`) sets local variables (`--surface`, `--surface-border`, `--heading`, `--muted`) that blocks use, so cards look right on either background without their own variants.
+**Section colors:** each section background (`light` = white, `dark` = navy) sets local variables (`--heading`, `--muted`, `--link-local`, `--frame`, `--frame-pad`) that blocks use, so they look right on either background without their own variants. Text blocks with media alternate sides within a section (media right, then left).
 
 ## Key boundaries
 
