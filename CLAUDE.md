@@ -46,7 +46,7 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 - `.env` (real secrets; never read or commit it)
 - `dist/` and `node_modules/` (generated)
 - `pnpm-lock.yaml`: let pnpm update it, never edit it by hand
-- `plans/Past_Plans/`: archived reference, don't edit
+- `docs/plans/Past_Plans/`: archived reference, don't edit
 
 ## Git
 
@@ -57,6 +57,6 @@ Full requirements: `docs/PRD.md`. Architecture and design tokens: `docs/ARCHITEC
 ## Workflow
 
 - Start a session by reading `docs/PROGRESS.md` and `docs/TASKS.md`.
-- Plans live in `plans/`: `Future_Plans/Unreviewed` → `Future_Plans/Reviewed` → `Current_Plans` → `Past_Plans`. Move files; don't copy them.
+- Plans live in `docs/plans/` (gitignored, local only): `Future_Plans/Unreviewed` → `Future_Plans/Reviewed` → `Current_Plans` → `Past_Plans`. Move files; don't copy them.
 - Log major choices in `docs/DECISIONS.md` (one line, with the reason).
 - End a session by adding a short entry to `docs/PROGRESS.md`.

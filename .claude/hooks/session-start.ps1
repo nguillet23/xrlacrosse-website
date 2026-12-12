@@ -10,11 +10,11 @@ if (Test-Path $progress) {
     Get-Content $progress -TotalCount 25
 }
 
-$current = Join-Path $root "plans\Current_Plans"
+$current = Join-Path $root "docs\plans\Current_Plans"
 $plans = Get-ChildItem $current -File -ErrorAction SilentlyContinue | Where-Object Name -ne ".gitkeep"
 if ($plans) {
     Write-Output ""
-    Write-Output "=== Active plans (plans/Current_Plans) ==="
+    Write-Output "=== Active plans (docs/plans/Current_Plans) ==="
     $plans | ForEach-Object { "- " + $_.Name }
 }
 

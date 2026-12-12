@@ -1,4 +1,3 @@
 # Files in .gitignore are skipped too
 pnpm-lock.yaml
 public/
-plans/Past_Plans/

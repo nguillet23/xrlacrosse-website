@@ -17,3 +17,6 @@ node_modules/
 dist/
 .lighthouseci/
 *.log
+
+# Local planning notes (not part of the repo)
+docs/plans/
