@@ -2,6 +2,14 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (animations)
+
+- Added small animations (user request): section headers and blocks fade up the first time they scroll into view (`Reveal` + `useInView`), the hero headline, subtitle and lead rise in one after another, images zoom 2% on hover (not videos), and the active nav link gets an underline that grows in (wide screens). Smooth scrolling was already on. Everything is off under reduced motion; reveals also show when printing.
+- Checked: typecheck, lint, format, assets, build; Lighthouse 0.93 to 0.94 performance, 1.0 for the rest; all 11 reveal blocks show after scrolling in the built site.
+- Footer now links to the project repo (https://github.com/xrlacrosse-nova/NovaXRLacrosse, public) beside "Back to top"; the URL lives in `site.repo`. The hero also has a white "View the code on GitHub" button under the lead (`hero.action`), which rises in after the lead.
+- Hero graphic made taller (viewBox 640x560) with a bigger goal (350x390), so it fills more of the space beside the headline; the shot still ends in the top corner.
+- Next: user review in the browser.
+
 ## 2026-12-12 (visual redesign)
 
 - Applied `plans/Current_Plans/visual-redesign.md` on `docs/remove-astro-references` (user request, not a new branch). One font (Archivo, condensed headings), sentence case, huge section titles with the lead beside them, navy Software section, no cards, avatars, shadows or blue decorative rules. The team is a plain row of names and roles. Hardware media alternates sides.
