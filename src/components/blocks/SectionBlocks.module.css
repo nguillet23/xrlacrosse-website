@@ -56,16 +56,6 @@
   border-radius: var(--radius);
 }
 
-.cardTitle {
-  margin-bottom: var(--space-2);
-  font-size: var(--text-lg);
-  color: var(--heading);
-}
-
-.cardBody {
-  margin: 0;
-}
-
 /* ---- Team ---- */
 
 .member {

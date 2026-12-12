@@ -55,18 +55,6 @@ function renderBlock(block: Block): ReactNode {
         </ul>
       );
 
-    case 'cards':
-      return (
-        <ul className={styles.grid}>
-          {block.cards.map((card, i) => (
-            <li key={i} className={styles.card}>
-              <h4 className={styles.cardTitle}>{card.title}</h4>
-              <p className={styles.cardBody}>{card.body}</p>
-            </li>
-          ))}
-        </ul>
-      );
-
     case 'team':
       return (
         <ul className={styles.grid}>

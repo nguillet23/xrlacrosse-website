@@ -60,30 +60,15 @@ export const sections: SectionContent[] = [
         status: 'final',
       },
       {
-        type: 'cards',
+        type: 'media',
         title: 'How it works',
-        cards: [
-          {
-            title: 'Motion-captured shooter',
-            body: 'The shooter plays a Rokoko motion capture of Will Macleod shooting, or its mirrored copy, so shots come from both hands. The ball leaves on the animation’s release frame.',
-            status: 'final',
-          },
-          {
-            title: 'Real ball physics',
-            body: 'Ball flight uses gravity plus air drag based on a real lacrosse ball. The launch velocity is solved so each ball arcs onto its aim point, at about 50–80 mph depending on the level.',
-            status: 'final',
-          },
-          {
-            title: 'One source of truth for saves',
-            body: 'A single GoalDetector script decides whether each shot is a save or a goal. The haptics, crowd noise, heatmap, shot trails, voice summary and history all listen to that one decision, so they always agree.',
-            status: 'final',
-          },
-          {
-            title: 'Gaze to start',
-            body: 'The controller is in the stick mount during play, so a session starts by looking at the START target for 3 seconds, using the headset’s eye tracking. A stray trigger pull can’t start a session early.',
-            status: 'final',
-          },
-        ],
+        media: {
+          kind: 'image',
+          src: 'images/software/project-overview.jpg',
+          alt: 'Project overview diagram in three parts. What the player sees: a virtual shooter throws a virtual ball with real physics toward the real goalie, who wears the Magic Leap 2 headset and holds a stick with the controller in a 3D-printed mount, in front of a virtual goal; each shot aims at a random spot in one of four goal quadrants and is either a save or a goal. One training session: look at the START ring for 3 seconds, countdown, the avatar shoots, the stick buzzes and the crowd cheers or boos for a save or goal, the next shot follows after a random wait until all shots are taken, then results show a heatmap, shot paths and a spoken summary. How it’s built: Magic Leap 2 hardware with the controller on a real stick; Unity 6 with the Magic Leap Unity SDK and OpenXR, built as an Android app; C# scripts where RandomLauncher runs the session and GoalDetector decides save or goal; and a settings board for players, difficulty (High school, College, Pro) and history, with voice commands and sessions saved as JSON on the headset.',
+          caption:
+            'Project overview: what the goalie sees, how a session runs, and how the system is built',
+        },
       },
       {
         type: 'gallery',

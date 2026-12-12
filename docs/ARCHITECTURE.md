@@ -59,7 +59,7 @@ All content lives in typed TS files under `src/content/`; the types are in `src/
 - **SectionContent:** `id`, `navLabel`, `title`, `lead?`, `variant` (`light` / `alt`), `status`, `blocks`
 - **Block** (union on `type`), rendered in order:
   - `text`: heading, paragraphs, optional `media` beside them
-  - `cards`; `media` (a standalone image fills the column); `gallery` (images side by side)
+  - `media` (a standalone image fills the column); `gallery` (images side by side)
   - `team`: pulls from `team.ts`
 - **Media** (union on `kind`): `image` needs `src` and `alt`; `video` needs `src` and `label`. `src` is a path inside `public/` with no leading slash; components turn it into a URL with `asset()` from `src/lib/asset.ts`.
 - **TeamMember:** `name`, `position`, `photo?`

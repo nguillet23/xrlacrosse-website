@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (project overview diagram)
+
+- Software "How it works" is now the project overview diagram from the final presentation (slide 6, System Description) instead of four text cards. It is saved as `images/software/project-overview.jpg`: 2560 px wide, 344 KB, with metadata stripped.
+- Removed the `cards` block type, which nothing uses anymore.
+- To check: whether the diagram's "NovaXR Lacrosse" title and "To build" footer are OK on the public site, and whether its text is readable on phones.
+
 ## 2026-12-11 (photos and final content)
 
 - The page is now three sections: Team, Software, Hardware. Copy comes from the final report and presentation. Problem, System, Testing, Results, Timeline and Learnings were tried and then removed by request, along with their code (metrics, testimonials, timeline, learnings, specs).

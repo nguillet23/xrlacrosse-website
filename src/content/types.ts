@@ -29,21 +29,12 @@ export interface VideoMedia {
 
 export type Media = ImageMedia | VideoMedia;
 
-// ---------- Small pieces used inside blocks ----------
-
-export interface Card {
-  title: string;
-  body: string;
-  status: Status;
-}
-
 // ---------- Section body blocks ----------
 // A section's body is a list of blocks, rendered in order.
 
 export type Block =
   /** Heading and paragraphs, with optional media beside them on wide screens. */
   | { type: 'text'; heading?: string; paragraphs: string[]; media?: Media; status: Status }
-  | { type: 'cards'; title?: string; cards: Card[] }
   /** Media on its own; a standalone image fills the column width. */
   | { type: 'media'; title?: string; media: Media }
   /** Several images side by side, wrapping on narrow screens. */

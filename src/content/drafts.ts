@@ -12,11 +12,6 @@ export function listDrafts(): string[] {
       if (block.type === 'text' && block.status === 'draft') {
         drafts.push(`  ${section.navLabel} text: ${block.heading ?? '(no heading)'}`);
       }
-      if (block.type === 'cards') {
-        for (const card of block.cards) {
-          if (card.status === 'draft') drafts.push(`  ${section.navLabel} card: ${card.title}`);
-        }
-      }
     }
   }
 
