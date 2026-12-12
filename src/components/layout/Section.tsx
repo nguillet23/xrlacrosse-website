@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { SectionVariant } from '../content/types.ts';
+import type { SectionVariant } from '../../content/types.ts';
 import styles from './Section.module.css';
 
 interface SectionProps {

@@ -7,7 +7,7 @@ export type Status = 'draft' | 'final';
 export type SectionVariant = 'light' | 'alt';
 
 // ---------- Media ----------
-// `src` is a path inside `public/`, without a leading slash (e.g. "images/Team.jpeg").
+// `src` is a path inside `public/`, without a leading slash (e.g. "images/team/team.jpg").
 
 export interface ImageMedia {
   kind: 'image';

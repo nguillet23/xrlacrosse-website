@@ -2,8 +2,8 @@ import type { ReactNode } from 'react';
 import { team } from '../../content/team.ts';
 import type { Block } from '../../content/types.ts';
 import { asset } from '../../lib/asset.ts';
-import { MediaBlock } from '../MediaBlock.tsx';
-import styles from './blocks.module.css';
+import { MediaBlock } from './MediaBlock.tsx';
+import styles from './SectionBlocks.module.css';
 
 interface SectionBlocksProps {
   blocks: Block[];

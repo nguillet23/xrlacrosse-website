@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { useActiveSection } from '../hooks/useActiveSection.ts';
+import { useActiveSection } from '../../hooks/useActiveSection.ts';
 import styles from './Navbar.module.css';
 
 export interface NavItem {

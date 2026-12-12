@@ -17,7 +17,7 @@ export const sections: SectionContent[] = [
         type: 'media',
         media: {
           kind: 'image',
-          src: 'images/Team.jpeg',
+          src: 'images/team/team.jpg',
           alt: 'The three team members standing together in suits and blazers in a Villanova classroom',
           caption: 'The team at the final presentation',
         },
@@ -28,8 +28,8 @@ export const sections: SectionContent[] = [
         title: 'Final demo',
         media: {
           kind: 'video',
-          src: 'videos/2_final-demo.mp4',
-          poster: 'images/posters/2_final-demo.jpg',
+          src: 'videos/final-demo.mp4',
+          poster: 'images/team/final-demo-poster.jpg',
           label: 'Final presentation demo of the goalie training system, seen through the headset',
           caption: 'The live demo from our final presentation, seen through the headset',
         },
@@ -53,7 +53,7 @@ export const sections: SectionContent[] = [
         ],
         media: {
           kind: 'image',
-          src: 'images/Headset_View.jpeg',
+          src: 'images/software/headset-view.jpg',
           alt: 'Headset view of a white virtual shooter standing across a real lab, seen past the edge of the virtual goal net',
           caption: 'Through the headset: the virtual shooter, seen from the goal',
         },
@@ -91,13 +91,13 @@ export const sections: SectionContent[] = [
         images: [
           {
             kind: 'image',
-            src: 'images/Heatmap.jpeg',
+            src: 'images/software/heatmap.jpg',
             alt: 'Headset view of the goal after a session, covered by a red-to-green heatmap with a legend from Goals to Saves and corner scores above it',
             caption: 'Heatmap on the goal: color shows the save rate',
           },
           {
             kind: 'image',
-            src: 'images/Shot_Trails.jpeg',
+            src: 'images/software/shot-trails.jpg',
             alt: 'Headset view of red and green ball trails curving from the virtual shooter toward the goal, with Recenter and Start targets floating in the room',
             caption: 'A trail for every shot, with the START and RECENTER targets',
           },
@@ -122,7 +122,7 @@ export const sections: SectionContent[] = [
         ],
         media: {
           kind: 'image',
-          src: 'images/ML_Glasses.jpeg',
+          src: 'images/hardware/ml-glasses.jpg',
           alt: 'A team member wearing the Magic Leap headset and holding the controller in a lab',
           caption: 'The Magic Leap 2 headset and controller',
         },
@@ -137,7 +137,7 @@ export const sections: SectionContent[] = [
         ],
         media: {
           kind: 'image',
-          src: 'images/Final_Mount.jpeg',
+          src: 'images/hardware/final-mount.jpg',
           alt: 'A navy 3D-printed clamp with a white hinged latch holding the black Magic Leap controller on the shaft of a white goalie stick, just below the head',
           caption:
             'The final mount: a tool-free cam-lever clamp that holds the controller on the shaft',

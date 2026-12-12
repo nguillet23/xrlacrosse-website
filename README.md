@@ -39,7 +39,7 @@ CI (`.github/workflows/ci.yml`) runs the same checks on every pull request, plus
 
 ## Editing content
 
-All site text lives in `src/content/`. To change words or media, edit those files and leave the components alone. Put images in `public/images/` and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
+All site text lives in `src/content/`. To change words or media, edit those files and leave the components alone. Put images in the section's folder under `public/images/` (`team/`, `software/`, `hardware/`; lowercase kebab-case `.jpg`) and videos in `public/videos/` (compressed `.mp4`, under 50 MB).
 
 ## Contributing
 

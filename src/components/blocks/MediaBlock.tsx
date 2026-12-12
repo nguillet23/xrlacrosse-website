@@ -1,5 +1,5 @@
-import type { Media } from '../content/types.ts';
-import { asset } from '../lib/asset.ts';
+import type { Media } from '../../content/types.ts';
+import { asset } from '../../lib/asset.ts';
 import styles from './MediaBlock.module.css';
 
 interface MediaBlockProps {

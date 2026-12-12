@@ -1,5 +1,5 @@
 // Checks that every image/video path referenced in src/content/ exists in public/.
-// Content paths look like 'images/Team.jpeg' (see src/lib/asset.ts). Run: pnpm check:assets
+// Content paths look like 'images/team/team.jpg' (see src/lib/asset.ts). Run: pnpm check:assets
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
