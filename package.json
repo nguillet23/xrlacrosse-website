@@ -14,7 +14,9 @@
     "lint": "oxlint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check:assets": "node scripts/check-assets.mjs"
+    "check:assets": "node scripts/check-assets.mjs",
+    "lighthouse:clean": "node -e \"fs.rmSync('.lighthouseci',{recursive:true,force:true})\"",
+    "lighthouse": "pnpm lighthouse:clean && npx --yes @lhci/cli@0.15.x autorun"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
