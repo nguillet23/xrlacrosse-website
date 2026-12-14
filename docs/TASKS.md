@@ -2,13 +2,13 @@
 
 Status: `todo` | `doing` | `done` | `dropped`
 
-| # | Task                                                                       | Status                             | Done when                                                        |
-| - | -------------------------------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------------- |
-| 1 | Write real Timeline and Learnings content                                  | todo                               | No `draft` entries left in either                                |
-| 2 | Replace placeholder metrics, testimonials, and team photos (after testing) | todo                               | No `XX` values or bracketed notes left                           |
-| 3 | CI workflow (lint, type check, build, Lighthouse, links)                   | doing: written, waits on repo (4a) | Runs on a PR and passes                                          |
-| 4 | Deploy workflow to GitHub Pages                                            | blocked: teammate sign-off         | Merging to `main` publishes the site                             |
-| 5 | Add Chris Miller's coach testimonial to the site (see below)               | todo                               | Quote and attribution are in `src/content/` and show on the site |
+| #   | Task                                                                       | Status                             | Done when                                                        |
+| --- | -------------------------------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------------- |
+| 1   | Write real Timeline and Learnings content                                  | todo                               | No `draft` entries left in either                                |
+| 2   | Replace placeholder metrics, testimonials, and team photos (after testing) | todo                               | No `XX` values or bracketed notes left                           |
+| 3   | CI workflow (lint, type check, build, Lighthouse, links)                   | doing: written, waits on repo (4a) | Runs on a PR and passes                                          |
+| 4   | Deploy workflow to GitHub Pages                                            | blocked: teammate sign-off         | Merging to `main` publishes the site                             |
+| 5   | Add Chris Miller's coach testimonial to the site (see below)               | todo                               | Quote and attribution are in `src/content/` and show on the site |
 
 ## Coach testimonial (for tasks 2 and 5)
 
