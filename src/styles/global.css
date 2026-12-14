@@ -8,6 +8,9 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  /* Stays at the user's size (16px default) until about 1270px wide, then grows to 125%.
+     Everything is in rem, so type, spacing and the content column scale together. */
+  font-size: clamp(100%, 0.5rem + 0.6vw, 125%);
   scroll-behavior: smooth;
   scroll-padding-top: var(--nav-height);
 }

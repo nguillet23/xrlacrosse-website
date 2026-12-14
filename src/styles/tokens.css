@@ -69,7 +69,8 @@
   --space-section: clamp(5rem, 2.5rem + 7vw, 10rem); /* top and bottom of each section */
 
   /* ---- Layout ---- */
-  --content-width: 72rem;
+  /* Grows with the screen from 72rem up to a 95rem cap (rem scales too, see global.css). */
+  --content-width: clamp(72rem, 40rem + 45vw, 95rem);
   --prose-width: 42rem;
   --gutter: var(--space-4); /* 16px side gutter on phones */
   --nav-height: 4rem;

@@ -2,6 +2,12 @@
 
 Newest entry first. A few lines each: what got done, what's next, any blockers.
 
+## 2026-12-12 (fluid width)
+
+- The design now scales with the screen up to a cap (user request). `--content-width` in `tokens.css` is `clamp(72rem, 40rem + 45vw, 95rem)`, and `html` font size in `global.css` is `clamp(100%, 0.5rem + 0.6vw, 125%)`, so rem-based type, spacing and the column grow together from about 1270px wide. Below that nothing changes. The hero graphic's max width went from 36rem to 48rem.
+- Checked at 360, 768, 1280, 1920 and 2560px: no horizontal overflow; the column is 1723px at 1920 and 1980px at 2560. Format, lint, types and build pass.
+- Next: user review on a large monitor and a phone.
+
 ## 2026-12-12 (plans folder, README)
 
 - Moved `plans/` to `docs/plans/` and gitignored it (local only now); updated the session-start hook, CLAUDE.md and `.prettierignore`.
